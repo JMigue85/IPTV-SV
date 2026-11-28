@@ -1598,7 +1598,7 @@ https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tva
 #EXTVLCOPT:http-referrer=https://www.latele.com.py/en-vivo
 https://rds3tf.desdeparaguay.net/latele/latele_py_baja/playlist.m3u8?admin=tvaccion
 
-#EXTINF:-1 tvg-id="AmericaParaguay.py" https://i.imgur.com/0COKxet.png" group-title="Paraguay" ,America TV
+#EXTINF:-1 tvg-id="AmericaParaguay.py" tvg-logo="https://i.imgur.com/0COKxet.png" group-title="Paraguay",America TV
 https://tv.mitvparaguay.com/hls?id=americatv
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/kEcOYML.png" group-title="Paraguay" ,Monumental TV HD
@@ -1718,7 +1718,7 @@ https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dyJyuXc.png" group-title="República Dominicana",ATV Canal 3 HD
-https://stream.haislin.com/ahoratv/index.m3u8 
+https://stream.haislin.com/ahoratv/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/npiRBPC.png" group-title="República Dominicana",Boca Chica TV 3 HD
 https://cdnfox.hostlagarto.com/bocachicatv/index.m3u8
@@ -4761,9 +4761,6 @@ https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg0
 
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD5100001G0_20250729T045047SQUARE.png" group-title="Infantiles", SuperToons TV (ES)
 https://jmp2.uk/stvp-ESBD5100001G0
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/yc2r75Tg/OIP.jpg" group-title="Infantiles", Laika Channel (ES)
-https://183.giatvcdn.com/giatvplayout7/giatv-209474/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD3200002V5_20250307T152147SQUARE.png" group-title="Infantiles", La Abeja Maya (ES)
 https://jmp2.uk/stvp-ESBD3200002V5
