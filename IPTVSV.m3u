@@ -1408,19 +1408,19 @@ https://tv.ulagos.cl/web/live.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Argentina",Telefe HD [Geo-Blocked]
+#EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Argentina",Telefe HD [Geo-Blocked]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.mitelefe.com/
 https://telefe.argtelemax.workers.dev/
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Argentina",Telefe SD
+#EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Argentina",Telefe SD
 https://m3u.tvcluboficial.com/free/ReachBot/Kip/874.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Argentina",Telefe Buenos Aires HD 
 http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Argentina",Telefe Rosario HD [Dailymotion] (Argentina) [Geo-Blocked]
+#EXTINF:-1 tvg-id="TelefeRosario.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Argentina",Telefe Rosario HD [Dailymotion] (Argentina) [Geo-Blocked]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
 #EXTVLCOPT:http-referrer=https://rosario.mitelefe.com/telefe-rosario-en-vivo
 https://www.dailymotion.com/video/xaekt76
@@ -1428,13 +1428,13 @@ https://www.dailymotion.com/video/xaekt76
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Argentina",Telefe Salta HD [No 24/7] (Argentina)
 https://canal11saltatv.unpocodeawita.workers.dev/
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="Argentina",Telefe Internacional SD (Argentina)
+#EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="Argentina",Telefe Internacional SD (Argentina)
 http://190.60.60.114:8000/play/a00r/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="Argentina",Telefe Internacional SD (Argentina)[Opc.2]
+#EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="Argentina",Telefe Internacional SD (Argentina)[Opc.2]
 http://200.115.120.1:8000/play/ca016/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="Argentina",Telefe Internacional SD (Argentina)[Opc.3]
+#EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="Argentina",Telefe Internacional SD (Argentina)[Opc.3]
 http://190.108.83.69:8000/play/a08l/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YqTNXDf.png" group-title="Argentina", Canal 2 Misiones (Misiones)
@@ -1472,10 +1472,10 @@ https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://www.elocho.tv/el-ocho-en-vivo
 https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="Argentina", El Nueve HD [Geo-Blocked]
+#EXTINF:-1 tvg-id="ELNueve.ar" tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="Argentina", El Nueve HD [Geo-Blocked]
 http://15.204.246.24:8080/elnueveHD/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="Argentina", El Nueve SD [Opc.2]
+#EXTINF:-1 tvg-id="ELNueve.ar" tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="Argentina", El Nueve SD [Opc.2]
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/353.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JUtAzg4.png" group-title="Argentina",Canal 9 Tele Vida Mendoza HD [Geo-Blocked]
@@ -1499,28 +1499,28 @@ https://vivo.solumedia.com:19360/dadaproductora/dadaproductora.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/VYcTRbd.png" group-title="Argentina", Canal 12 Puerto Madryn (Chubut)
 https://nd106.republicaservers.com:4433/hls/c7827/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="Argentina", El Trece SD
+#EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="Argentina", El Trece SD
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/362.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="Argentina", El Trece SD [Opc.2]
+#EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="Argentina", El Trece SD [Opc.2]
 http://190.108.83.69:8000/play/a01d/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="Argentina", El Trece SD [Opc.3]
+#EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="Argentina", El Trece SD [Opc.3]
 http://200.7.99.59:8000/play/a0gm/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HXRpRlK.png" group-title="Argentina", Canal 21 Posadas (Misiones)
 https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="Argentina", Net TV HD (Buenos Aires) No 24/7]
+#EXTINF:-1 tvg-id="NetTV.ar" tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="Argentina", Net TV HD (Buenos Aires) No 24/7]
 http://45.134.141.161:2200/ARG/Net_TV/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="Argentina", Net TV HD (Buenos Aires) No 24/7][Opc.2]
+#EXTINF:-1 tvg-id="NetTV.ar" tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="Argentina", Net TV HD (Buenos Aires) No 24/7][Opc.2]
 https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/vFwPhPS.png" group-title="Argentina", TN HD (Buenos Aires) No 24/7][Opc.2]
+#EXTINF:-1 tvg-id="TN.ar" tvg-logo="https://i.imgur.com/vFwPhPS.png" group-title="Argentina", TN HD (Buenos Aires) No 24/7][Opc.2]
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/xFgJawa.png" group-title="Argentina", Argentinisima Satelital SD (Nacional)
+#EXTINF:-1 tvg-id="ArgentinisimaSatelital.ar" tvg-logo="https://i.imgur.com/xFgJawa.png" group-title="Argentina", Argentinisima Satelital SD (Nacional)
 https://stream1.sersat.com/hls/argentinisima.m3u8
 
 #EXTINF:-1 tvg-logo="https://t5satelital.com/wp-content/uploads/2023/09/T5-Satelital-en-vivo-Online.png" group-title="Argentina", T5 Satelital (Corrientes)
@@ -1532,13 +1532,13 @@ https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Argentina", LAMIL35
 https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/V1xZV72.png" group-title="Argentina", Ciudad Magazine HD (Buenos Aires) [No 24/7]
+#EXTINF:-1 tvg-id="CiudadMagazine.ar" tvg-logo="https://i.imgur.com/V1xZV72.png" group-title="Argentina", Ciudad Magazine HD (Buenos Aires) [No 24/7]
 http://200.50.155.180:8010/play/a0h26/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/V1xZV72.png" group-title="Argentina", Ciudad Magazine HD (Buenos Aires) [No 24/7] [Opc.2]
+#EXTINF:-1 tvg-id="CiudadMagazine.ar" tvg-logo="https://i.imgur.com/V1xZV72.png" group-title="Argentina", Ciudad Magazine HD (Buenos Aires) [No 24/7] [Opc.2]
 http://190.7.19.206:8098/play/a0mc/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/V1xZV72.png" group-title="Argentina", Ciudad Magazine HD (Buenos Aires) [No 24/7] [Opc.3]
+#EXTINF:-1 tvg-id="CiudadMagazine.ar" tvg-logo="https://i.imgur.com/V1xZV72.png" group-title="Argentina", Ciudad Magazine HD (Buenos Aires) [No 24/7] [Opc.3]
 http://200.219.40.1:8000/play/a02h/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QIGSf4L.png" group-title="Argentina", Litus TV [No 24/7](Santa Fe)
@@ -1550,28 +1550,28 @@ https://panel.host-live.com:19360/8012/8012.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/88MVgwX.png" group-title="Argentina",Tele Posadas [No 24/7]
 https://iptv.ixfo.com.ar:30443/live/TelePosadasTv/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/88MVgwX.png" group-title="Argentina",CineAR [Geo-Blocked]
+#EXTINF:-1 tvg-id="CineAr.ar" tvg-logo="https://i.imgur.com/88MVgwX.png" group-title="Argentina",CineAR [Geo-Blocked]
 http://181.209.105.115:2525/play/cinear/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/88MVgwX.png" group-title="Argentina",CineAR [Opc.2]
+#EXTINF:-1 tvg-id="CineAr.ar" tvg-logo="https://i.imgur.com/88MVgwX.png" group-title="Argentina",CineAR [Opc.2]
 http://200.50.155.180:8010/play/a0h12/index.m3u8
 
 
 
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg" group-title="Paraguay",SNT Paraguay HD 
+#EXTINF:-1 tvg-id="SNT.py" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg" group-title="Paraguay",SNT Paraguay HD 
 https://tv.mitvparaguay.com/hls?id=snt
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg" group-title="Paraguay",SNT Paraguay HD [Opc.2]
+#EXTINF:-1 tvg-id="SNT.py" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg" group-title="Paraguay",SNT Paraguay HD [Opc.2]
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/113.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg" group-title="Paraguay",SNT Paraguay HD [Opc.3]
+#EXTINF:-1 tvg-id="SNT.py" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg" group-title="Paraguay",SNT Paraguay HD [Opc.3]
 http://45.170.130.224:8000/play/a013/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="Paraguay",Telefuturo Paraguay HD [Geo-Blocked]
+#EXTINF:-1 tvg-id="Telefuturo.py" tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="Paraguay",Telefuturo Paraguay HD [Geo-Blocked]
 https://zn1tf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8?admin=tvaccion
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="Paraguay",Telefuturo Paraguay HD 
+#EXTINF:-1 tvg-id="Telefuturo.py" tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="Paraguay",Telefuturo Paraguay HD 
 https://rds3tf.desdeparaguay.net/telefuturo/telefuturo_py_alta/chunks.m3u8?admin=tvaccion
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/vEMnZF4.png" group-title="Paraguay",GEN Paraguay HD
@@ -1670,7 +1670,7 @@ https://video.hostingcaaguazu.com:19360/uniradiotv/uniradiotv.m3u8
 #EXTVLCOPT:http-referrer=https://www.canalpro.com.py/en-vivo
 https://www.desde-paraguay.com/pro.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/OqfBMGy.png" group-title="Paraguay" ,ABC TV HD [No 24/7]
+#EXTINF:-1 tvg-id="ABCTV.py" tvg-logo="https://i.imgur.com/OqfBMGy.png" group-title="Paraguay" ,ABC TV HD [No 24/7]
 https://tv.mitvparaguay.com/hls?id=abctv
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oxPEZas.png" group-title="Paraguay" ,En Lengua de Senas TV HD [No 24/7]
@@ -3973,7 +3973,7 @@ https://cloudvideo.servers10.com:8081/8130/index.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/212021.jpg?1788401363" group-title="Entretenimiento / Cine / Series", Pixel Channel (Nicaragua)
 https://183.giatvcdn.com/giatv/giatv-pixelchanneltv/pixelchanneltv/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telemax_Argentina_%282018%29.png/960px-Telemax_Argentina_%282018%29.png" group-title="Entretenimiento / Cine / Series", Telemax (Argentina)
+#EXTINF:-1 tvg-id="Telemax.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telemax_Argentina_%282018%29.png/960px-Telemax_Argentina_%282018%29.png" group-title="Entretenimiento / Cine / Series", Telemax (Argentina)
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BzQphbw.png" group-title="Entretenimiento / Cine / Series", UCL (Uruguay)
@@ -4469,10 +4469,10 @@ https://unlimited6-cl.dps.live/c9/c9.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/SnbGpoK.png" group-title="Informativos", Santa María TV (Coyhaique - Aysén)
 https://pantera1-100gb-cl-movistar.dps.live/smtv/smtv.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png" group-title="Informativos", Canal 26 (Nacional)
+#EXTINF:-1 tvg-id="Canal26.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png" group-title="Informativos", Canal 26 (Nacional)
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/R4wXVxf.png" group-title="Informativos", Canal 22 (Argentina - Nacional)
+#EXTINF:-1 tvg-id="Canal22.mx" tvg-logo="https://i.imgur.com/R4wXVxf.png" group-title="Informativos", Canal 22 (Argentina - Nacional)
 https://media.cdnvid.com/public/7c3g8h159tip.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/NdZ8NfhW/Oam-Bi-S5.png" group-title="Informativos", Canal 6 Digital [No 24/7](Misiones)
@@ -4487,7 +4487,7 @@ https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bGoGiry.png" group-title="Informativos", San Luis + (San Luis)
 https://stream.condoristream.com/live/gFNNZzfsW2e8VsnfRnqP2oHtOMK9V8GO/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4hDCB1M.png" group-title="Informativos", 24/7 Canal de Noticias (Neuquén)
+#EXTINF:-1 tvg-id="24/7CanaldeNoticias.ar" tvg-logo="https://i.imgur.com/4hDCB1M.png" group-title="Informativos", 24/7 Canal de Noticias (Neuquén)
 https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bXHHtcb.png" group-title="Informativos", Canal Provincial (Buenos Aires)
@@ -4827,10 +4827,10 @@ https://video07.logicahost.com.br/oldieshits/oldieshits/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/wWFSQjq/OLD-HITS-HD.jpg" group-title="Música", Oldies Hits SD (ES) [No 24/7]
 https://video03.logicahost.com.br/oldieshits_esp/oldieshits_esp/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://telechancho.github.io/tvlogos/MusicTop.jpg" group-title="Música", MusicTop
+#EXTINF:-1 tvg-id="Musictop.ar" tvg-logo="https://telechancho.github.io/tvlogos/MusicTop.jpg" group-title="Música", MusicTop
 http://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8
 
-#EXTINF:-1 tvg-logo="https://telechancho.github.io/tvlogos/TierramiaTV.jpg" group-title="Música", Tierramia TV
+#EXTINF:-1 tvg-id="TierraMiaTV.ar" tvg-logo="https://telechancho.github.io/tvlogos/TierramiaTV.jpg" group-title="Música", Tierramia TV
 http://stream-gtlc.telecentro.net.ar/hls/tierramiahls/main.m3u8
 
 #EXTINF:-1 tvg-logo="https://telechancho.github.io/tvlogos/Vorterix.jpg" group-title="Música", Vorterix SD
@@ -5762,7 +5762,7 @@ https://183.giatvcdn.com/ssh101/ssh101/vidaalmaximo11/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lVpDLVU.png" group-title="Religiosos",Unife TV (Perú)
 https://cdn.mycloudstream.io/hls/live/broadcast/xundwjvp/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/USD6Wn8.png" group-title="Religiosos",Canal Orbe 21 (Argentina)
+#EXTINF:-1 tvg-id="Canal21.ar" tvg-logo="https://i.imgur.com/USD6Wn8.png" group-title="Religiosos",Canal Orbe 21 (Argentina)
 https://stream.arcast.net:4443/canal21/ngrp:canal21_all/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/M0fMypR.png" group-title="Religiosos",TV Solidaria Remar (Argentina)
