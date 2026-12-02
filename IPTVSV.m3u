@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://iptv-epg.org/files/epg-pertbrfdhx.xml,https://iptv-epg.org/files/epg-hn.xml,https://iptv-epg.org/files/epg-ni.xml,https://iptv-epg.org/files/epg-pa.xml"
+#EXTM3U x-tvg-url="https://iptv-epg.org/files/epg-pertbrfdhx.xml,https://iptv-epg.org/files/epg-hn.xml,https://iptv-epg.org/files/epg-ni.xml,https://iptv-epg.org/files/epg-pa.xml"
 
 #EXTINF:-1 tvg-id="Canal2.sv" tvg-logo="https://i.ibb.co/ccx6tKDg/Canal-2-El-Salvador-2005.png" group-title="El Salvador - TCS",Canal 2 TCS SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
@@ -136,7 +136,7 @@ https://service.cdn-stream.com/wow/wow_tv/playlist.m3u8
 
 
 #EXTINF:-1 tvg-id="Canal3.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-3-Guatemala-en-VIVO-Online-en-directo-1068x601.png" group-title="Guatemala",Canal 3 El Super Canal SD [Geo-blocked]
-https://guastream.com:3172/stream/play.m3u8
+https://guastream.com:3274/stream/play.m3u8
 
 #EXTINF:-1 tvg-id="Canal3.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-3-Guatemala-en-VIVO-Online-en-directo-1068x601.png" group-title="Guatemala",Canal 3 El Super Canal SD [Opc.2]
 http://181.119.177.253:8000/play/a03o/index.m3u8
@@ -174,8 +174,14 @@ http://45.5.118.152:8000/play/a02s/index.m3u8
 #EXTINF:-1 tvg-id="Canal13-Trecevision.gt" tvg-logo="https://i.imgur.com/C1yVU3J.png" group-title="Guatemala",Canal 13 SD  (Nacional) [Opc.3]
 http://190.61.101.11:7050/play/a07f/index.m3u8?hls
 
-#EXTINF:-1 tvg-logo="https://alba-gt-tn23.cdn.mediatiquepress.com/wp-content/uploads/2022/12/cropped-Logo-TN23-01-e1679410540114-256x256.png" group-title="Guatemala",TN23 SD  (Nacional)
+#EXTINF:-1 tvg-logo="https://alba-gt-tn23.cdn.mediatiquepress.com/wp-content/uploads/2022/12/cropped-Logo-TN23-01-e1679410540114-256x256.png" group-title="Guatemala",TN23 SD (Nacional)
 https://ddycmnicl95kp.cloudfront.net/live/by1ualyjwslr/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://alba-gt-tn23.cdn.mediatiquepress.com/wp-content/uploads/2022/12/cropped-Logo-TN23-01-e1679410540114-256x256.png" group-title="Guatemala",TN23 SD (Nacional) [Opc.2]
+https://guastream.com:3249/stream/play.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.tvguatemalaenvivo.com/upload/TVGT-PLUS.png" group-title="Guatemala",TVGT PLUS HD (Nacional)
+https://guastream.com:3905/stream/play.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BtGK7iZ.png" group-title="Guatemala",A+ Guate HD
 http://179.60.224.196:8000/play/a0e2/index.m3u8
@@ -2091,6 +2097,11 @@ https://tv.bitstreaming.net:3348/multi_live/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/I7yB176.png" group-title="Bolivia", Red TV Shop [No 24/7]
 https://master.tucableip.com/redtvshop/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://deltaboliviainstitucion.org/wp-content/uploads/2021/12/cropped-LOGO-DELTA-500-1.png" group-title="Bolivia", Delta TV SD [No 24/7]
+https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8
+
+
+
 
 
 
@@ -2590,7 +2601,7 @@ https://cdn.global.elektamedia.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u
 https://cdn.global.elektamedia.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://neotch.com/wp-content/uploads/2019/11/animash-instagram-e1756949508579-720x720.png" group-title="Anime",Animash
-http://38.7.195.44:8000/play/a0ce
+http://181.78.121.15:8000/play/a00h/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://neotch.com/wp-content/uploads/2019/11/animash-instagram-e1756949508579-720x720.png" group-title="Anime",Animash [Opc.2]
 http://38.210.105.10:8000/play/a07p/index.m3u8
@@ -2598,8 +2609,11 @@ http://38.210.105.10:8000/play/a07p/index.m3u8
 #EXTINF:-1 tvg-logo="https://neotv.energeek.cl/assets/img/channels/max-anime-3-c.png" group-title="Anime",Max Anime (América Latina)
 https://cdnlive.klicgo.net/maxanime/live/playlist_dvr.m3u8
 
-#EXTINF:-1 tvg-id="AZTV" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981903574/a81c20e9ef21_480_270.jpeg" group-title="Anime",Anime TV (América Latina)
+#EXTINF:-1 tvg-id="" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981903574/a81c20e9ef21_480_270.jpeg" group-title="Anime",Anime TV (América Latina)
 https://live-evg13.tv360.bitel.com.pe/bitel/animetv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://televisao.tv/images/anime-tv.jpg" group-title="Anime",Anime TV (BR)
+http://190.108.93.156:1234/play/estr/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/pstream/209474.png?1794536202" group-title="Anime",Delmi
 https://183.giatvcdn.com/giatvplayout7/giatv-209474/playlist.m3u8
@@ -2609,6 +2623,9 @@ https://183.giatvcdn.com/giatvplayout7/giatv-210634/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/pstream/210596.png?1794536467" group-title="Anime",Delmi Galicia
 https://183.giatvcdn.com/giatvplayout7/giatv-210596/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://tse2.mm.bing.net/th/id/OIP.lmS5ExjCXUs5uftZJyk1RgHaHa?r=0&pid=Api" group-title="Anime",Nica+
+https://cdn.kift.live/live/nica/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://janimotion.com/brand/janimotion-mark.svg" group-title="Anime",Janimotion (América Latina)
 https://janimotion.com/hls/janimotion/index.m3u8
@@ -3775,10 +3792,13 @@ http://186.148.175.138:8000/play/a075
 #EXTINF:-1 tvg-id="Citytv.gt" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ed/Citytv_2009.svg/revision/latest?cb=20250922183431" group-title="Entretenimiento Premium", CityTV SD [Opc.3]
 http://152.231.29.139:8000/play/a0fr/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rliwD3S.png" group-title="Entretenimiento Premium",Canal 9 SD (Nicaragua)
+http://179.60.224.196:8000/play/a0ge/index.m3u8
+
 #EXTINF:-1 tvg-logo="" group-title="Entretenimiento Premium",Canal 9 
 http://181.119.83.235:8000/play/C062/index.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="Entretenimiento Premium",Canal 9 
+#EXTINF:-1 tvg-logo="" group-title="Entretenimiento Premium",Canal 9 [Opc.2]
 http://190.97.251.144:8000/play/a02g/index.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Entretenimiento Premium",Nueve 
