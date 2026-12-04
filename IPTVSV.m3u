@@ -1277,6 +1277,8 @@ https://7.innovatestream.pe:19360/mieltv/mieltv.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/TBPVOBI.png" group-title="Perú", Radio Tropical HD [Not 24/7] (Tarapoto)
 https://videoserver.tmcreativos.com:19360/raditropical/raditropical.m3u8
 
+#EXTINF:-1 tvg-logo="https://micanal.ovh/profilePics/349-691364cf57641.png" group-title="Perú", Casma TV HD [Not 24/7]
+https://micanal.ovh/livestreams/349.MH2YEGDCHBVR.m3u8
 
 
 
@@ -1442,7 +1444,8 @@ https://tv.ulagos.cl/web/live.m3u8
 #EXTINF:-1 tvg-logo="https://tse2.mm.bing.net/th/id/OIP.dm_SwP1-1qzO5fHy1UZT7AHaHa?r=0&pid=Api" group-title="Chile",Panoramica Informativa (Aysen)
 https://origin-cl.xtreamcast.co/panoramicatv/panoramicatv/playlist.m3u8
 
-
+#EXTINF:-1 tvg-logo="https://canal11aysen.cl/wp-content/uploads/2022/05/canal-once-puerto-aysen-150x150.png" group-title="Chile",Canal 11 (Aysen)
+https://v2.tustreaming.cl/canal11aysen/index.m3u8
 
 
 
@@ -1630,9 +1633,6 @@ https://tv.mitvparaguay.com/hls?id=snt
 #EXTINF:-1 tvg-id="SNT.py" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg" group-title="Paraguay",SNT Paraguay HD [Opc.2]
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/113.m3u8
 
-#EXTINF:-1 tvg-id="SNT.py" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg" group-title="Paraguay",SNT Paraguay HD [Opc.3]
-http://45.170.130.224:8000/play/a013/index.m3u8
-
 #EXTINF:-1 tvg-id="Telefuturo.py" tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="Paraguay",Telefuturo Paraguay HD [Geo-Blocked]
 https://zn1tf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8?admin=tvaccion
 
@@ -1797,26 +1797,35 @@ https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zKWFgeQ.png" group-title="República Dominicana",RTVD 4 HD [Opc.2]
 http://45.5.117.57:8200/play/a03o/index.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="República Dominicana",Telemicro 5 SD
-https://ds.tvabierta.net/memfs/efab0d97-68d8-414e-8cdc-23d539b09944.m3u8
+#EXTINF:-1 tvg-logo="https://tvabierta.net/005.png" group-title="República Dominicana",Telemicro 5 SD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+https://hls-us2.tvabierta.net/secure-hls/005.m3u8
 
 #EXTINF:-1 tvg-logo="https://elseis.do/img/logo-header.png" group-title="República Dominicana",Canal 6 El Seis HD
 https://stream.elseis.do/canal6/live_1080.m3u8 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zKWFgeQ.png" group-title="República Dominicana",Antena 7 SD 
-https://hls.tvabierta.net/hls/007.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+https://hls-us2.tvabierta.net/secure-hls/007.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zKWFgeQ.png" group-title="República Dominicana",Antena 7 SD [Geo-Blocked]
 https://d3gie3ig6argu.cloudfront.net/ts:abr.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zKWFgeQ.png" group-title="República Dominicana",Telemedios 8 SD
-https://hls.tvabierta.net/hls/008.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+https://hls-us2.tvabierta.net/secure-hls/008.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/rkgWToA.jpg" group-title="República Dominicana",Color Vision 9 HD
-https://hls.tvabierta.net/hls/009.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+https://hls-us2.tvabierta.net/secure-hls/009.m3u8
+
+#EXTINF:-1 tvg-id="TeleAntillas.dr" tvg-logo="https://i.imgur.com/G1pJZkC.png" group-title="República Dominicana",Tele Antillas SD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+https://hls-us2.tvabierta.net/secure-hls/010.m3u8
 
 #EXTINF:-1 tvg-id="Telesistema11.dr" tvg-logo="https://i.imgur.com/ZzeZKCu.png" group-title="República Dominicana",Telesistemas 11 SD
-https://hls.tvabierta.net/hls/011.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+https://hls-us2.tvabierta.net/secure-hls/011.m3u8
 
 #EXTINF:-1 tvg-id="Telesistema11.dr" tvg-logo="https://i.imgur.com/ZzeZKCu.png" group-title="República Dominicana",Telesistema 11 SD [Opc.2]
 http://181.78.61.202:8000/play/a03n
@@ -1828,6 +1837,10 @@ http://187.245.231.227:8000/play/a0ro/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
 #EXTVLCOPT:http-referrer=https://telemicro.com.do/telecentro-en-vivo/
 https://live2.telemicro.com.do/live/telecentrocast_1080p/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/F17zNXh.png" group-title="República Dominicana",Telecentro 13 HD [Opc.2]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+https://hls-us2.tvabierta.net/secure-hls/013.m3u8
 
 #EXTINF:-1 tvg-logo="https://tvabierta.net/014.png" group-title="República Dominicana", Catorce  TV
 https://stream.haislin.com/14tv/index.m3u8
@@ -1841,10 +1854,11 @@ https://live4.telemicro.com.do/live/digital15cast_1080p/playlist.m3u8
 https://ss2.tvrdomi.com:1936/ame47/ame47/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QE0XWLh.png" group-title="República Dominicana",Antena 21 SD
-https://hls.tvabierta.net/hls/021.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+https://hls-us2.tvabierta.net/secure-hls/021.m3u8
 
 #EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/94f0e5b759ff96455c37eea1f4c736fd95ea131982c7a772e2ee02b73083ed52.png" group-title="República Dominicana",RNN 27 HD
-https://2-fss-2.streamhoster.com/pl_138/206532-6829902-1/playlist.m3u8
+https://live.obitv.com.do/canal27.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hEJ6lZ9.png" group-title="República Dominicana",Telecanal 28 HD
 https://edge.essastream.com/telecanal28/index.m3u8
@@ -1876,9 +1890,6 @@ https://streamunoapp.com:3553/live/cromtvlive.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
 #EXTVLCOPT:http-referrer=https://telemicro.com.do/telemicro-en-vivo/
 https://live2.telemicro.com.do/live/55/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TeleAntillas.dr" tvg-logo="https://i.imgur.com/G1pJZkC.png" group-title="República Dominicana",Tele Antillas SD
-https://hls.tvabierta.net/hls/010.m3u8
 
 #EXTINF:-1 tvg-logo="https://canaldelsol.com/img/logo-canaldelsol.png" group-title="República Dominicana",Canal del Sol HD
 https://stream.canaldelsol.com/sol26/master.m3u8
@@ -2110,10 +2121,13 @@ https://master.tucableip.com/redtvshop/index.m3u8
 #EXTINF:-1 tvg-logo="https://deltaboliviainstitucion.org/wp-content/uploads/2021/12/cropped-LOGO-DELTA-500-1.png" group-title="Bolivia", Delta TV SD [No 24/7]
 https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8
 
-#EXTINF:-1 tvg-logo="https://deltaboliviainstitucion.org/wp-content/uploads/2021/12/cropped-LOGO-DELTA-500-1.png" group-title="Bolivia", AbyaYala TV HD [No 24/7]
+#EXTINF:-1 tvg-logo="https://abyayala.tv.bo/wp-content/uploads/2026/10/LOGO-528px.gif" group-title="Bolivia", AbyaYala TV HD [No 24/7]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://abyayala.tv.bo/en-vivo-2/
 https://seo.tv.bo/hls/AbyaYala.m3u8
+
+#EXTINF:-1 tvg-logo="https://micanal.ovh/profilePics/79-69e671c2d68f5.png" group-title="Bolivia", TVSXTV HD [No 24/7]
+https://micanal.ovh/livestreams/79.H2F2M0K99BWW.m3u8
 
 
 
@@ -2915,6 +2929,9 @@ https://183.giatvcdn.com/giatv/giatv-cnal70tv/cnal70tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/05/26/23/177981261781/1666ae69c89b_480_270.png" group-title="Cine / Películas",Fillka TV
 https://live-evg5.tv360.bitel.com.pe/bitel/fillka/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://micanal.ovh/profilePics/142-6819ed2226a9f.png" group-title="Cine / Películas",AllyTV
+https://micanal.ovh/livestreams/142.RZYR3NWFIHKH.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/l3rdme1.png" group-title="Cine / Películas", Tele Clásicos
 https://183.giatvcdn.com/giatvplayout7/giatv-211454/playlist.m3u8
 
@@ -2973,7 +2990,7 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4d
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-64e6e46f27a915f9b5184e9a.m3u8?X-Plex-Token=aodMBFfiWQ9a_wrQtBsJ
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/fz6bFWLw/Logo-estatico-full-color-1-e1738953849431.png" group-title="Cine / Películas", Todo Cine
-https://aegis-cloudfront-1.tubi.video/be9224ff-0bff-440d-aa84-40afcb2150b5/playlist.m3u8
+https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-644c446d7472b186783f359e.m3u8?x-plex-token=PAJPssNuqYz84qKe6xog
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/kV2YQv6r/Logo-cine-de-horror-Mayo5.png" group-title="Cine / Películas", Cine de Horror
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-64e6e2f04a5e9b4cedc6d52b.m3u8?x-plex-token=aodMBFfiWQ9a_wrQtBsJ
@@ -3861,6 +3878,9 @@ https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.arra.mx/cdn/shop/collections/banner--chespirito--brand-web.png" group-title="Entretenimiento / Cine / Series",Chespirito TV
 https://183.giatvcdn.com/giatvplayout7/giatv-211111/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://micanal.ovh/profilePics/82-67e9c4e36e398.jpg" group-title="Entretenimiento / Cine / Series",Ultra TV Digital
+https://micanal.ovh/livestreams/82.Y5V0JHNSYGDA.m3u8
+
 #EXTINF:-1 tvg-logo="https://yt3.ggpht.com/sfbEpnwLN9LSi6mWM2BzYv0o_mqleBXJuqInnedZL_MpL9g3sRETgulMpaiD-IDt8tHRF_8kTA=s48-c-k-c0x00ffffff-no-rj" group-title="Entretenimiento / Cine / Series",Narcos, Sicarios y Acción (YouTube)
 https://www.youtube.com/watch?v=fTi3aTD7JxM
 
@@ -3896,8 +3916,6 @@ https://stream.enlineatv.net/hls/retrotv/1_2/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0jTwh5Mn/El-Pituco-TV.png" group-title="Entretenimiento / Cine / Series", Pituco TV [No 24/7]
 https://imagenuniversaltv.net:3439/live/elpitucolive.m3u8
-
-
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/tJ8F8XJL/339934625-6637234786303842-283053087769760685-n-removebg-preview.png" group-title="Entretenimiento / Cine / Series", ITV Patagonia (Punta Arenas - Magallanes)
 https://unlimited1-us.dps.live/itv/itv.smil/playlist.m3u8
@@ -4802,10 +4820,7 @@ http://181.225.190.242:8000/play/a01e
 #EXTINF:-1 tvg-id="DisneyChannel.sv" group-title="Infantiles" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",Disney Channel HD (Opc.4)
 http://45.186.254.75:8000/play/a0ck/index.m3u8
 
-#EXTINF:-1 tvg-id="DisneyChannel.sv" group-title="Infantiles" tvg-logo="https://1000logos.net/wp-content/uploads/2020/09/Disney-Channel-Logo.png",Disney Channel HD (Opc.5)
-http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8
-
-#EXTINF:-1 tvg-id="DisneyChannel.sv" group-title="Infantiles" tvg-logo="https://1000logos.net/wp-content/uploads/2020/09/Disney-Channel-Logo.png" ,Disney Channel SD (opc.6)
+#EXTINF:-1 tvg-id="DisneyChannel.sv" group-title="Infantiles" tvg-logo="https://1000logos.net/wp-content/uploads/2020/09/Disney-Channel-Logo.png" ,Disney Channel SD (opc.5)
 http://181.143.237.211:85/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0
 
 #EXTINF:-1 group-title="Infantiles" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/ff/DreamWorks_Animation_SKG_logo_with_fishing_boy.svg/960px-DreamWorks_Animation_SKG_logo_with_fishing_boy.svg.png",Dreamswork HD
@@ -5816,7 +5831,7 @@ http://181.224.255.210:8001/play/a0m5/index.m3u8?hls
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/xWgt9N4/enlace-tbn.png" group-title="Religiosos",Enlace TBN (Internacional)
-https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
+https://livecdnusa.enlace.plus/enlace/master.m3u8
 
 #EXTINF:-1 tvg-id="EWTN.sv" tvg-logo="https://i.imgur.com/KvpMbkd.png" group-title="Religiosos",EWTN (Internacional)
 https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/live/playlist.m3u8
@@ -5837,7 +5852,7 @@ https://teleon.tv/stream/cG5wODQ4NzY5MXBucDg0.m3u8
 https://bild-und-ton.stream/sophiatv-es/smil:sophia-tv-es.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://ejtv.wpenginepowered.com/wp-content/uploads/2014/07/ejtvlogo3.png" group-title="Religiosos",EJTV (Internacional)
-https://livecdnusa.enlace.plus/ejtv/smil:ejtv-hd.smil/playlist.m3u8
+https://livecdnusa.enlace.plus/ejtv/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/RSk6cDT/SPIRIT-TV-HD.jpg" group-title="Religiosos", Spirit TV HD (EN)
 https://cdnlive.myspirit.tv/LS-ATL-43240-2/index.m3u8
@@ -5888,7 +5903,7 @@ https://cdn.mycloudstream.io/hls/live/broadcast/xundwjvp/index.m3u8
 https://stream.arcast.net:4443/canal21/ngrp:canal21_all/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/M0fMypR.png" group-title="Religiosos",TV Solidaria Remar (Argentina)
-https://canadaremar2.todostreaming.es/live/argentina-web.m3u8
+https://stream.visual777.com/hls/out_3071/index.m3u8?cookieCheck=1
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lmKLiJ3.jpg" group-title="Religiosos",Canal 13 Jujuy (Argentina)
 https://genexservicios.com:19360/canal13jujuy/canal13jujuy.m3u8
@@ -5952,7 +5967,7 @@ https://pantera1-100gb-cl-movistar.dps.live/nctv/nctv.smil/playlist.m3u8
 https://panel.tvstream.cl:1936/8024/8024/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/yn5M8dw/telefides-costa-rica.png" group-title="Religiosos",Telefides [No 24/7](Costa Rica)
-https://s2.cwebtv.net:4433/telefides/telefides/playlist.m3u8
+https://5eac7b031d945.streamlock.net/TELEFIDES/TELEFIDES/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/mbB8hqL/blanco-crop.png" group-title="Religiosos",San José TV (Costa Rica)
 https://rtmp.info/sanjosetv/envivo/playlist.m3u8
@@ -5979,7 +5994,7 @@ https://5bf8041cb3fed.streamlock.net/ReformaTV/ReformaTV/index.m3u8
 https://cloudvideo.servers10.com:8081/8118/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dudxyqk.png" group-title="Religiosos",JN19 (Perú)
-https://servilive.com:3028/live/jntv19live.m3u8
+https://sc1.wasidata.com/Jn19/video.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/gt6UvG8.png" group-title="Religiosos",Escúchame Radio TV [No 24/7](Nicaragua)
 https://stmv1.transmissaodigital.com/pedro9800/pedro9800/playlist.m3u8
