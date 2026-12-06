@@ -1447,21 +1447,11 @@ https://origin-cl.xtreamcast.co/panoramicatv/panoramicatv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://canal11aysen.cl/wp-content/uploads/2022/05/canal-once-puerto-aysen-150x150.png" group-title="Chile",Canal 11 (Aysen)
 https://v2.tustreaming.cl/canal11aysen/index.m3u8
 
-
-
-
-
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Argentina",Telefe HD [Geo-Blocked]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.mitelefe.com/
 https://telefe.argtelemax.workers.dev/
-
-#EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Argentina",Telefe SD
-https://m3u.tvcluboficial.com/free/ReachBot/Kip/874.m3u8
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Argentina",Telefe Buenos Aires HD 
-http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="TelefeRosario.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Argentina",Telefe Rosario HD [Dailymotion] (Argentina) [Geo-Blocked]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
@@ -1524,9 +1514,6 @@ https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlis
 #EXTINF:-1 tvg-id="ELNueve.ar" tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="Argentina", El Nueve HD [Geo-Blocked]
 http://15.204.246.24:8080/elnueveHD/index.m3u8
 
-#EXTINF:-1 tvg-id="ELNueve.ar" tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="Argentina", El Nueve SD [Opc.2]
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/353.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JUtAzg4.png" group-title="Argentina",Canal 9 Tele Vida Mendoza HD [Geo-Blocked]
 https://unlimited1-saopaulo.dps.live/televidaar/livestream1/chunks.m3u8
 
@@ -1554,13 +1541,10 @@ https://vivo.solumedia.com:19360/dadaproductora/dadaproductora.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/VYcTRbd.png" group-title="Argentina", Canal 12 Puerto Madryn (Chubut)
 https://nd106.republicaservers.com:4433/hls/c7827/index.m3u8
 
-#EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="Argentina", El Trece SD
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/362.m3u8
-
-#EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="Argentina", El Trece SD [Opc.2]
+#EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="Argentina", El Trece SD 
 http://190.108.83.69:8000/play/a01d/index.m3u8
 
-#EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="Argentina", El Trece SD [Opc.3]
+#EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="Argentina", El Trece SD [Opc.2]
 http://200.7.99.59:8000/play/a0gm/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HXRpRlK.png" group-title="Argentina", Canal 21 Posadas (Misiones)
