@@ -4783,16 +4783,16 @@ http://190.108.83.69:8000/play/a08g/index.m3u8
 https://183.giatvcdn.com/giatv/giatv-MYJETIXRETRO/MYJETIXRETRO/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Nickelodeon.ni" group-title="Infantiles" tvg-logo="https://i.imgur.com/E84jnP8.png",Nickelodeon HD (Opc.1)
-http://181.224.255.210:8001/play/a0fm/index.m3u8?hls
+http://181.66.249.246:8000/play/a0fh/index.m3u8
 
 #EXTINF:-1 tvg-id="Nickelodeon.ni" group-title="Infantiles" tvg-logo="https://i.imgur.com/E84jnP8.png",Nickelodeon HD (Opc.2)
-http://181.224.255.210:8001/play/a0ol/index.m3u8?hls
+http://190.60.60.114:8000/play/a036/index.m3u8
 
 #EXTINF:-1 tvg-id="Nickelodeon.ni" group-title="Infantiles" tvg-logo="https://i.imgur.com/E84jnP8.png",Nickelodeon HD (Opc.3)
-http://181.224.200.5:2277/play/a0bm/index.m3u8
+http://201.240.104.137:8000/play/niki/index.m3u8
 
 #EXTINF:-1 tvg-id="NickJr.gt" group-title="Infantiles" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",Nick JR HD (Opc.1)
-http://190.108.83.69:8000/play/a03l/index.m3u8
+http://138.99.179.64:8000/play/a03y/index.m3u8
 
 #EXTINF:-1 tvg-id="NickJr.gt" group-title="Infantiles" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",Nick JR SD (Opc.2)
 http://181.79.87.130:8000/play/a032/index.m3u8
