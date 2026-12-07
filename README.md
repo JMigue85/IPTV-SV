@@ -62,10 +62,12 @@ Lista IPTV enfocada principalmente en canales de El Salvador, con contenido adic
 ### 📱 Android (Recomendación principal)
 **Televizo** + **MPV** como reproductor externo *(la mejor combinación probada)*
 
-### 💻 PC
-- **FredTV** (mejor opción)
+### 💻 PC (Windows / Linux)
+- **LubaTV** (mejor opción): fork de FredTV con interfaz más moderna y yt-dlp actualizado. [Descargar la última versión](https://github.com/LuisBadal0/LubaTV/releases/latest)
 - **MPV Player**
 - **IPTVnator**
+
+> ℹ️ Los instaladores de LubaTV para Windows aún no están firmados, así que SmartScreen puede mostrar un aviso: elige **Más información → Ejecutar de todas formas**.
 
 ### 🍏 macOS
 **IPTVnator** *(Alternativa recomendada)*
@@ -81,6 +83,13 @@ Lista IPTV enfocada principalmente en canales de El Salvador, con contenido adic
 
 ### ⚙️ Ajustes recomendados:
 *   Activa la **Decodificación por Software** en los ajustes de MPV y VLC para una mayor compatibilidad de video.
+
+### ▶️ Canales de YouTube, Twitch, Kick y Dailymotion
+
+Algunos canales de la lista no son un stream `.m3u8` directo, sino un enlace a una página (Twitch, Kick, YouTube, Dailymotion y similares). Para reproducirlos el reproductor necesita **yt-dlp (ytdl)**:
+
+*   📱 **Android:** usa el fork **[mpv-android con ytdl](https://github.com/mpv-android/mpv-android/pull/58)** (el APK está en la descripción de esa página). Se instala como una app aparte y Android puede avisar de "app no segura" al instalarla; es normal: elige *Más información → Instalar de todos modos*. Después activa **ytdl** en **Opciones avanzadas** y elígelo como reproductor externo si tu app lo permite.
+*   💻 **PC:** **LubaTV** ya incluye yt-dlp en Windows; en Linux usa el yt-dlp de tu distribución. Con MPV también necesitas tener yt-dlp instalado.
 
 ---
 
