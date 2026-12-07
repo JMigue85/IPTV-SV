@@ -9,9 +9,11 @@ Uso:
     python generar_reporte.py IPTVSV.m3u PlutoTV.ES.m3u PlutoTV.MX.m3u
 """
 
+import re
 import sys
 import argparse
 from datetime import datetime
+from urllib.parse import urlparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import requests
@@ -23,19 +25,44 @@ from verificar_m3u import parsear_m3u, verificar_canal
 CODIGOS_POSIBLE_FALSO_POSITIVO = ("HTTP 403", "HTTP 451", "HTTP 401")
 
 # Etiquetas que el propio dueño de la lista ya usa en el nombre del canal
-# para marcar restricción geográfica. Si el canal trae esta etiqueta, se
-# marca como posible falso positivo sin importar qué error haya dado
-# (timeout, conexión rechazada, etc.) -- porque el canal casi seguro sí
-# funciona para usuarios en la región correcta.
+# para marcar restricción geográfica.
 ETIQUETAS_GEO_EN_NOMBRE = ("geo-blocked", "geo blocked", "geobloqueado", "geo-bloqueado", "geo bloqueado")
 
+# Plataformas de video cuyo enlace es una PÁGINA (no un stream .m3u8 directo). El verificador no puede
+# reproducirlas (necesitan yt-dlp), así que su resultado no es confiable: se marcan como falso positivo.
+PLATAFORMAS_DE_VIDEO = (
+    "twitch.tv", "kick.com", "youtube.com", "youtu.be", "dailymotion.com", "dai.ly",
+    "facebook.com", "fb.watch", "vimeo.com", "rumble.com", "odysee.com", "tiktok.com",
+    "ok.ru", "vk.com", "vkvideo.ru", "trovo.live", "dlive.tv", "bitchute.com", "x.com", "twitter.com",
+)
+# si la ruta apunta a un manifiesto o stream directo, NO es una página de plataforma
+STREAM_DIRECTO = re.compile(r"\.(m3u8?|mpd|ts)(\?|$)", re.I)
 
-def es_posible_falso_positivo(error, nombre=""):
-    if nombre and any(etiqueta in nombre.lower() for etiqueta in ETIQUETAS_GEO_EN_NOMBRE):
-        return True
-    if not error:
+
+def es_pagina_de_plataforma(url):
+    try:
+        u = urlparse(url)
+    except ValueError:
         return False
-    return any(codigo in error for codigo in CODIGOS_POSIBLE_FALSO_POSITIVO)
+    host = (u.hostname or "").lower()
+    if not any(host == d or host.endswith("." + d) for d in PLATAFORMAS_DE_VIDEO):
+        return False
+    return not STREAM_DIRECTO.search(u.path or "")
+
+
+def motivo_falso_positivo(error, nombre="", url=""):
+    """Devuelve 'plataforma', 'geo' o None (caído real)."""
+    if url and es_pagina_de_plataforma(url):
+        return "plataforma"
+    if nombre and any(etiqueta in nombre.lower() for etiqueta in ETIQUETAS_GEO_EN_NOMBRE):
+        return "geo"
+    if error and any(codigo in error for codigo in CODIGOS_POSIBLE_FALSO_POSITIVO):
+        return "geo"
+    return None
+
+
+def es_posible_falso_positivo(error, nombre="", url=""):
+    return motivo_falso_positivo(error, nombre, url) is not None
 
 
 def verificar_archivo(ruta, hilos, timeout, max_por_servidor, reintentos, espera_reintento):
@@ -66,6 +93,11 @@ def verificar_archivo(ruta, hilos, timeout, max_por_servidor, reintentos, espera
     return resultados
 
 
+def escapar_markdown(texto):
+    """Evita que [No 24/7](Venezuela) se convierta en un enlace roto dentro de la tabla."""
+    return texto.replace("|", "\\|").replace("[", "\\[").replace("]", "\\]")
+
+
 def escribir_reporte(resultados_por_archivo, ruta_salida):
     fecha = datetime.now().strftime("%Y-%m-%d %H:%M:%S UTC")
 
@@ -87,11 +119,14 @@ def escribir_reporte(resultados_por_archivo, ruta_salida):
         "> - **Geo-bloqueo** (el canal solo permite IPs de cierto país/región)\n"
         "> - **Restricción de User-Agent** (el servidor solo acepta reproductores específicos)\n"
         "> - **Restricción de Referer** (el servidor exige que la petición venga de cierto sitio)\n"
+        "> - **Plataformas de video** (Twitch, Kick, YouTube, Dailymotion y similares): el enlace es una "
+        "página y no un stream directo, así que el verificador no puede reproducirlo; funcionan en un "
+        "reproductor con yt-dlp (por ejemplo MPV con ytdl o LubaTV)\n"
         ">\n"
         "> Los errores marcados con 🟡 **posible falso positivo** son los más propensos "
-        "a este tipo de bloqueo -- ya sea por el código de respuesta (HTTP 401/403/451) "
-        "o porque el propio canal ya trae la etiqueta **[Geo-Blocked]** en su nombre -- "
-        "y no implican necesariamente que el canal esté realmente caído.\n"
+        "a este tipo de problema -- ya sea por el código de respuesta (HTTP 401/403/451), "
+        "porque el propio canal trae la etiqueta **[Geo-Blocked]** en su nombre, o porque es una "
+        "plataforma de video -- y no implican necesariamente que el canal esté realmente caído.\n"
     )
     lineas.append("## Resumen general\n")
     lineas.append("| Total canales | ✅ OK | ❌ Caídos/Error |")
@@ -120,8 +155,14 @@ def escribir_reporte(resultados_por_archivo, ruta_salida):
             lineas.append("| Canal | Motivo |")
             lineas.append("|---|---|")
             for c in lista:
-                marca = "🟡 *(posible falso positivo)*" if es_posible_falso_positivo(c["error"], c["nombre"]) else "🔴"
-                lineas.append(f"| {c['nombre']} | {marca} {c['error']} |")
+                motivo = motivo_falso_positivo(c["error"], c["nombre"], c.get("url", ""))
+                if motivo == "plataforma":
+                    marca = "🟡 *(plataforma de video, requiere yt-dlp)*"
+                elif motivo == "geo":
+                    marca = "🟡 *(posible falso positivo)*"
+                else:
+                    marca = "🔴"
+                lineas.append(f"| {escapar_markdown(c['nombre'])} | {marca} {c['error']} |")
             lineas.append("\n</details>\n")
 
     with open(ruta_salida, "w", encoding="utf-8") as f:
