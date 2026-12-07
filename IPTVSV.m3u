@@ -136,7 +136,7 @@ https://service.cdn-stream.com/wow/wow_tv/playlist.m3u8
 
 
 #EXTINF:-1 tvg-id="Canal3.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-3-Guatemala-en-VIVO-Online-en-directo-1068x601.png" group-title="Guatemala",Canal 3 El Super Canal SD [Geo-blocked]
-https://guastream.com:3274/stream/play.m3u8
+https://guastream.com:3210/stream/play.m3u8
 
 #EXTINF:-1 tvg-id="Canal3.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-3-Guatemala-en-VIVO-Online-en-directo-1068x601.png" group-title="Guatemala",Canal 3 El Super Canal SD [Opc.2]
 http://181.119.177.253:8000/play/a03o/index.m3u8
@@ -178,7 +178,7 @@ http://190.61.101.11:7050/play/a07f/index.m3u8?hls
 https://ddycmnicl95kp.cloudfront.net/live/by1ualyjwslr/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://alba-gt-tn23.cdn.mediatiquepress.com/wp-content/uploads/2022/12/cropped-Logo-TN23-01-e1679410540114-256x256.png" group-title="Guatemala",TN23 SD (Nacional) [Opc.2]
-https://guastream.com:3249/stream/play.m3u8
+https://guastream.com:3751/stream/play.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.tvguatemalaenvivo.com/upload/TVGT-PLUS.png" group-title="Guatemala",TVGT PLUS HD (Nacional)
 https://guastream.com:3905/stream/play.m3u8
@@ -576,8 +576,7 @@ https://eu1.servers10.com:8081/cedrostv/index.m3u8
 https://59ef525c24caa.streamlock.net/garabitoTV/garabitotv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/m3xu6Ms.png" group-title="Costa Rica",TeleBrunca HD (Zona Sur)
-https://59ef525c24caa.streamlock.net/telebrunca/telebrunca/playlist.m3u8
-
+https://k4.usastreams.com/telebrunca/telebrunca/playlist.m3u8
 
 
 
