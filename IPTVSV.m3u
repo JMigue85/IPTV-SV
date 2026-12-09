@@ -1449,6 +1449,10 @@ https://origin-cl.xtreamcast.co/panoramicatv/panoramicatv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://canal11aysen.cl/wp-content/uploads/2022/05/canal-once-puerto-aysen-150x150.png" group-title="Chile",Canal 11 (Aysen)
 https://v2.tustreaming.cl/canal11aysen/index.m3u8
 
+
+
+
+
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Argentina",Telefe HD [Geo-Blocked]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
@@ -1474,6 +1478,9 @@ http://181.232.188.21:8282/play/a022/index.m3u8
 
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="Argentina",Telefe Internacional SD (Argentina)[Opc.3]
 http://190.108.83.69:8000/play/a08l/index.m3u8
+
+#EXTINF:-1 tvg-id="AmericaTV.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png/500px-Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png" group-title="Argentina",America TV [YouTube]
+https://www.youtube.com/watch?v=zcWXboTnous
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YqTNXDf.png" group-title="Argentina", Canal 2 Misiones (Misiones)
 https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
@@ -3190,7 +3197,7 @@ http://201.240.104.137:8000/play/a088/index.m3u8
 http://190.60.60.114:8000/play/a02n/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Cine / Películas Premium",HBO HD
-http://38.7.195.44:8000/play/a0g4
+http://190.60.60.114:8000/play/a04d/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Cine / Películas Premium",HBO HD [Opc.2]
 http://181.79.87.131:8000/play/a0ei/index.m3u8
@@ -3373,7 +3380,7 @@ http://186.33.1.71:8000/play/a0ij/index.m3u8
 http://45.228.234.62:8000/play/a06x/index.m3u8
 
 #EXTINF:-1 tvg-id="Space.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",Space HD [Opc.2]
-http://190.108.83.69:8000/play/a04e/index.m3u8
+http://201.240.104.137:8000/play/space/index.m3u8
 
 #EXTINF:-1 tvg-id="Space.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",Space HD [Opc.3]
 http://45.130.161.15:8000/play/a04l/index.m3u8
@@ -3451,7 +3458,7 @@ http://45.167.1.136:8000/play/a02s
 http://186.148.182.83:8000/play/a09e/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/50qCnM5N/Atrescine-logo-svg.webp" group-title="Cine / Películas Premium",A3Cine HD
-http://69.30.249.42:8002/play/a001
+http://45.166.93.156:9999/play/a00h/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/50qCnM5N/Atrescine-logo-svg.webp" group-title="Cine / Películas Premium",A3Cine SD [Opc.2]
 http://45.5.117.57:8200/play/a0hq/index.m3u8
@@ -3469,7 +3476,7 @@ http://181.79.92.47:18000/play/a01n/index.m3u8
 http://190.60.39.218:8000/play/a01z/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fmh.la/img/logo_rewind.png" group-title="Cine / Películas Premium",FMH reWIND [Opc.3]
-http://181.225.96.99:8000/play/a01z/index.m3u8
+http://190.60.39.219:8000/play/a01z/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fmh.la/img/logo_flashback.png" group-title="Cine / Películas Premium",FMH FlashBack
 http://201.186.41.99:8001/play/a06m/index.m3u8
@@ -3478,7 +3485,7 @@ http://201.186.41.99:8001/play/a06m/index.m3u8
 http://45.186.254.75:8000/play/a07j/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://go.wintv.pe/cache/logos256/FMH_MOVIES.png" group-title="Cine / Películas Premium",FMH Movies [Opc.2]
-http://45.172.92.111:8000/play/a038/index.m3u8
+http://201.186.41.99:8001/play/a06e/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://go.wintv.pe/cache/logos256/FMH_MOVIES.png" group-title="Cine / Películas Premium",FMH Movies [Opc.3]
 http://38.210.105.10:8000/play/a07s/index.m3u8
@@ -3519,8 +3526,7 @@ http://177.93.43.241:4567/play/bollywood
 #EXTINF:-1 tvg-logo="" group-title="Cine / Películas Premium",OSN TV Movies Holliwood HD
 http://109.127.93.226:50107/play/a019
 
-#EXTINF:-1 tvg-logo="" group-title="Cine / Películas Premium",Canal Holliwood BR HD
-http://144.64.90.239:8003/play/a00q/index.m3u8
+
 
 
 
