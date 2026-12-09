@@ -320,10 +320,10 @@ https://183.giatvcdn.com/giatv/giatv-worldtvgt/worldtvgt/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2CB5ezq.png" group-title="Honduras",HCH HD (Nacional)
-https://live.streamhch.com/live/streams/hch1.m3u8
+http://190.97.183.101:8000/play/a07k
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2CB5ezq.png" group-title="Honduras",HCH SD (Nacional) [Opc.2]
-http://200.59.191.177:8000/play/a0m6/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2CB5ezq.png" group-title="Honduras",HCH SD (Nacional) [YouTube]
+https://www.youtube.com/watch?v=YpETdXwXnQ4
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2CB5ezq.png" group-title="Honduras",HCH HD (Nacional) [Dailymotion]
 https://www.dailymotion.com/video/x81za5c
