@@ -1541,7 +1541,7 @@ https://stmvideo6.livecastv.com/oncestream/oncestream/playlist.m3u8
 https://vivo.solumedia.com:19360/dadaproductora/dadaproductora.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/VYcTRbd.png" group-title="Argentina", Canal 12 Puerto Madryn (Chubut)
-https://nd106.republicaservers.com:4433/hls/c7827/index.m3u8
+https://nd106.republicaservers.com/hls/c7827/index.m3u8
 
 #EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/s1sdjuh.png" group-title="Argentina", El Trece SD 
 http://190.108.83.69:8000/play/a01d/index.m3u8
@@ -2095,7 +2095,7 @@ http://190.104.15.135/0.ts
 https://183.giatvcdn.com/ssh101/ssh101/bolivianews/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/BTV_logo_2026.png" group-title="Bolivia",Bolivia TV SD
-http://200.59.191.177:8000/play/a0m4/index.m3u8?hls
+http://167.250.133.214:8000/play/a026
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/BTV_logo_2026.png" group-title="Bolivia",Bolivia TV  HD [Opc.3]
 http://190.181.61.93:8000/play/a001/index.m3u8
@@ -5195,6 +5195,9 @@ https://v2.tustreaming.cl/fantasiatv/index.m3u8
 #EXTINF:-1 tvg-logo="https://neotv.energeek.cl/assets/img/channels/planetaTV-music.png" group-title="Música",Planeta TV [No 24/7](Chile)
 https://tls-cl.cdnz.cl/planetatv/live/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8wDMgmB.jpg" group-title="Música", La Perla Radio TV (Ecuador) [Not 24/7]
+https://eu1.servers10.com:8081/8068/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/a97MaV2.png" group-title="Música", Radio Monumental TV (Ecuador) [Not 24/7]
 https://cloud37.ecuatel.com/monumentaltv/live/manifest.m3u8
 
@@ -5299,7 +5302,7 @@ http://157.100.9.51:8000/play/a25q
 
 
 #EXTINF:-1 tvg-logo="https://canvas-lb.tubitv.com/opts/0Wqdtb7VjWAc4Q==/c01bd1fb-966f-47e7-b382-fbbf9889e620/CHgQeDoFMS4xLjlAAQ==" group-title="FOX",FOX (TUBI CEAM)
-https://b.tubi1.apollo.adrise.io/live/fox-2-j8fvmx.m3u8
+https://d.tubi1.apollo.adrise.io/live/fox-tubi-ydqrsr.m3u8
 
 #EXTINF:-1 group-title="FOX" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png", Fox (TUBI Internacional)
 https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
