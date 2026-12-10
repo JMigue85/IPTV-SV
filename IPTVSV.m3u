@@ -208,7 +208,7 @@ http://190.61.101.11:7050/play/a088/index.m3u8?hls
 http://45.5.118.152:8000/play/a0c0/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Cgy4TbN.png" group-title="Guatemala",TeveGlobo Xela HD [No 24/7] (Quetzaltenango)
-https://giatv.bozztv.com/giatv/giatv-tevegloboxela/tevegloboxela/chunks.m3u8
+https://183.giatvcdn.com/giatv/giatv-tevegloboxela/tevegloboxela/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.telecostaescuintla.com/gallery_gen/f57408fa00aca6d969248be4b56b48e6.png" group-title="Guatemala", Telecosta HD [No 24/7]
 https://tv91.hostingnuclear.com:19360/telecosta/telecosta.m3u8
@@ -3972,10 +3972,13 @@ https://play.folkloretv.pe/StreamSD/index.m3u8
 https://mitv.getstreamhosting.com:1936/live/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="latele.py" tvg-logo="" group-title="Entretenimiento / Cine / Series", LA TELE HD
-http://190.108.83.69:8000/play/a0cr/index.m3u8
+http://181.66.249.246:8000/play/a04q/index.m3u8
 
 #EXTINF:-1 tvg-id="latele.py" tvg-logo="" group-title="Entretenimiento / Cine / Series", LA TELE HD [Opc.2]
 http://186.148.196.100:8000/play/a022
+
+#EXTINF:-1 tvg-id="latele.py" tvg-logo="" group-title="Entretenimiento / Cine / Series", LA TELE HD [Opc.3]
+http://190.119.112.28:8000/play/a07y/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0vX9oJF.png" group-title="Entretenimiento / Cine / Series", Telemar (Ecuador - Esmeraldas)
 https://cloudpro.servidoresdestream.com:8081/8020/index.m3u8
@@ -4075,13 +4078,13 @@ https://jmp2.uk/stvp-ES440000327
 https://amg00658-amg00658c117-canelatv-us-11650.playouts.now.amagi.tv/ts-us-e2-n1/playlist/amg00658-canelamediafast-channele-canelatvus/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://canvas-lb.tubitv.com/opts/K_mJ4FVyjBezRg==/a903ad40-5f60-4adc-828f-54c0b403481c/CHgQeDoFMS4xLjlAAQ==" group-title="Entretenimiento / Cine / Series", Cheaters en Español
-https://live-manifest.production-public.tubi.io/live/eca7fc67-ab6a-4d29-a25f-d8d77b7467a4/playlist.m3u8
+https://d.tubi1.apollo.adrise.io/live/cheaters-en-espanol-zwk8li.m3u8
 
 #EXTINF:-1 tvg-logo="https://canvas-lb.tubitv.com/opts/RpUdI1HHOi0oMA==/8605b3b6-3605-44ef-b0d0-89a85b409bf6/CHgQeDoFMS4xLjlAAQ==" group-title="Entretenimiento / Cine / Series", FilmRise Crímenes Verdaderos
-https://live-manifest.production-public.tubi.io/live/957d00c2-f581-4ec1-a49f-f571ad30faa8/playlist.m3u8
+https://a.tubi1.apollo.adrise.io/live/filmrise-crimenes-verdaderos-i7he8e.m3u8
 
 #EXTINF:-1 tvg-logo="https://canvas-lb.tubitv.com/opts/y4kaoqWciYmkng==/2d21c4c1-c88d-4869-b75a-712da0dfad67/CHgQeDoFMS4xLjlAAQ==" group-title="Entretenimiento / Cine / Series", FilmRise Series Gratis
-https://live-manifest.production-public.tubi.io/live/5b66e78a-fc9e-4ffb-bbb0-00d4d2af2c53/playlist.m3u8
+https://a.tubi1.apollo.adrise.io/live/filmrise-series-gratis-wrqzkt.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/q9p1Spj.png" group-title="Entretenimiento / Cine / Series", TV Lobo Durango (Durango / México)
 https://5ca9af4645e15.streamlock.net/lobodurango/videolobodurango/playlist.m3u8
@@ -5040,6 +5043,9 @@ https://d198ro05q94rc4.cloudfront.net/1080p/index.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Música",XITE ROCK TV SD
 https://d198ro05q94rc4.cloudfront.net/480p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/b79c1102-0a7d-4310-a0df-6cbe6fb660e2/xitehits_logo_WHITE_-_Arlette_FiranRDX2.png" group-title="Música",XITE HITS TV
+://xite-rakuten.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8f/RumbaTV.jpg/revision/latest?cb=20210517025153&path-prefix=es" group-title="Música",RumbaTV HD
 http://191.97.55.72:8000/play/a0035/index.m3u8
@@ -6188,7 +6194,7 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=16196
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=16201
 
 #EXTINF:-1 group-title="FreeTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/9a55c004-93af-4da6-83e7-b272648ea971/FreeTVDrama_cover_1920x1080_-_Ralph_Campillo.jpg", FreeTV Drama
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=16198&content_channel=FreeTV&content_language=es&livestream=1&id=19353&override_expiration=1500&sign=YCYIcagQbCkvVJbr48HsjqfQvh9LtKC3pmb%2BY9xhhSU%3D
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16198
 
 #EXTINF:-1 tvg-logo="https://images.plex.tv/photo?size=large-1920&scale=1&url=https:%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F16a5a06f-8a9e-4364-bce5-56f228f88c17%2FFreeTVHorror_cover_1920x1080_-_Ralph_Campillo.jpg" group-title="FreeTV", FreeTV Terror
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=16194
