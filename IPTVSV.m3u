@@ -1311,8 +1311,8 @@ https://ddycmnicl95kp.cloudfront.net/live/xmw27slnrnv8/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nJOVM6e.png" group-title="Chile", La Red HD (Nacional)[Opc.2]
 http://38.7.197.119:4000/play/a01a/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/nJOVM6e.png" group-title="Chile", La Red HD (Nacional)[Opc.3]
-http://38.7.197.119:4000/play/a01a/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nJOVM6e.png" group-title="Chile", La Red SD (Nacional)[Opc.3]
+http://152.231.29.139:8000/play/a0e2/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nJOVM6e.png" group-title="Chile", La Red 2 HD (Nacional)
 http://38.3.162.3:18009/play/a08r/index.m3u8
@@ -1427,9 +1427,6 @@ https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MOwLCwT.png" group-title="Chile", TV Quellón HD (Quellón - Los Lagos)
 https://pantera1-100gb-cl-movistar.dps.live/tvquellon/tvquellon.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/DmdBf9S.png" group-title="Chile", Canal 11 Aysén HD [No 24/7] (Aysén)
-https://v2.tustreaming.cl/canal11aysen/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LvzLg33.png" group-title="Chile", UTalca TV HD (Campus TV - Talca / Maule)
 https://pantera1-100gb-cl-movistar.dps.live/campustv/campustv.smil/playlist.m3u8
@@ -3236,7 +3233,7 @@ http://190.108.83.69:8000/play/a03k/index.m3u8
 http://200.59.191.177:8000/play/a0qv/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="HBOPop.ni" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png",HBO POP HD (Opc.3)
-http://190.108.83.69:8000/play/a03k/index.m3u8
+http://45.4.3.177:9999/play/a0gj
 
 #EXTINF:-1 tvg-id="HBOFamily.gt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png" group-title="Cine / Películas Premium",HBO Family HD
 http://190.108.83.69:8000/play/a03x/index.m3u8
@@ -3272,7 +3269,7 @@ http://181.224.255.210:8001/play/a0re/index.m3u8?hls
 http://190.60.59.60:8000/play/a0pd/index.m3u8
 
 #EXTINF:-1 tvg-id="HBOSignature.gt" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png",HBO Signature SD [Opc.3]
-http://181.224.255.210:8001/play/a0re/index.m3u8?hls
+http://177.53.152.117:8000/play/a06a/index.m3u8
 
 #EXTINF:-1 tvg-id="WarnerChannel.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" group-title="Cine / Películas Premium",Warner Channel HD 
 http://181.78.4.253:11003/play/a0cq/index.m3u8
@@ -4574,7 +4571,7 @@ http://190.108.83.69:8000/play/a01a/index.m3u8
 http://181.224.255.210:8001/play/a0r8/index.m3u8?hls
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oBz3CgE.png" group-title="Informativos",RPP TV HD (Perú - Nacional)[Opc.3]
-http://190.108.83.69:8000/play/a01a/index.m3u8
+http://200.49.242.13:8000/play/a029/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oBz3CgE.png" group-title="Informativos",TVPE Noticias (Perú)
 https://cdnhd.iblups.com/hls/902c1a0395264f269f1160efa00660e47.m3u8
@@ -5785,7 +5782,7 @@ http://181.78.61.202:8000/play/a01i
 http://181.66.249.246:8000/play/a0ff/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN3.gt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="ESPN",ESPN 3 SD (Opc.2)
-http://181.78.61.202:8000/play/a01n
+http://190.60.60.114:8000/play/a03w/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN4.ni" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="ESPN",ESPN 4 HD (Opc.2)
 http://181.78.61.202:8000/play/a01j
