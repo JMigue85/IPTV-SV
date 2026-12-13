@@ -606,9 +606,6 @@ http://200.59.191.177:8000/play/a0pc/index.m3u8?hls
 #EXTINF:-1 tvg-id="LasEstrellas.mx" group-title="México" tvg-logo="https://i.ibb.co/pF7gtSQ/las-estrellas-co.png",Las Estrellas SD (Nacional)[V2](Opc.4)
 http://186.148.196.100:8000/play/a01g
 
-#EXTINF:-1 tvg-id="LasEstrellas.mx" tvg-logo="https://i.ibb.co/pF7gtSQ/las-estrellas-co.png" group-title="México", Las Estrellas HD (Nacional)[V3]
-http://45.167.2.101:8000/play/a0pk/index.m3u8
-
 #EXTINF:-1 tvg-id="Canal5.mx" tvg-logo="https://i.imgur.com/uZdVSoW.png" group-title="México", Canal 5 HD (Nacional)
 http://190.61.101.11:7050/play/a098/index.m3u8?hls
 
@@ -1772,14 +1769,125 @@ https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8
 
 
 
+#EXTINF:-1 tvg-logo="https://a7tvjarabacoa.netlify.app/IMG_1968.PNG" group-title="República Dominicana",A7 TV
+https://183.giatvcdn.com/ssh101/ssh101/a7tvjarabacoa/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3770-294x165-FFFFFF.jpg" group-title="República Dominicana",Aguila TV
+https://fox.hostlagarto.com:8081/aguilatv/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dyJyuXc.png" group-title="República Dominicana",ATV Canal 3 HD
 https://stream.haislin.com/ahoratv/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/C3fdPYGs/Alcarrizo.jpg" group-title="República Dominicana",Alcarrizos TV HD
+https://5790d294af2dc.streamlock.net/alcarrizostv/alcarrizostv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/C3fdPYGs/Alcarrizo.jpg" group-title="República Dominicana",Alegre TV RD SD
+https://streamunoapp.com:3149/live/alegretvlive.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/QWR9SOH.png" group-title="República Dominicana",Atabal TV HD
+https://vdopanel.jlahozconsulting.com:3648/live/atabaltvlive.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/I2wRq88.png" group-title="República Dominicana",Bajo Techo TV HD
+https://fox.hostlagarto.com:8081/bajotechotv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.banivision.com/wp-content/uploads/2023/04/Bani-Vision-Favicon.png" group-title="República Dominicana",Bani Vision TV HD
+https://videostream.shockmedia.com.ar/hls/banivision/banivision.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/XqQ3kCs.png" group-title="República Dominicana",Bella Vision HD
+https://fox.hostlagarto.com:8081/bellavision8hd/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/npiRBPC.png" group-title="República Dominicana",Boca Chica TV 3 HD
 https://cdnfox.hostlagarto.com/bocachicatv/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/npiRBPC.png" group-title="República Dominicana",Boca Chica TV 3 HD [Opc.2]
 https://fox.hostlagarto.com:8081/bocachicatv/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3d8cLm9.jpg" group-title="República Dominicana",Camu TV SD
+https://183.giatvcdn.com/ssh101/ssh101/camutv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3d8cLm9.jpg" group-title="República Dominicana",Cana TV Digital HD
+https://cdnfox.hostlagarto.com/canatvdigital/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/JO5yuNC.png" group-title="República Dominicana",Canal DTV HD
+https://s.emisoras.tv:8081/dtv/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/isXlMAh.png" group-title="República Dominicana",Cananga TV HD
+https://cdn.streamingcpanel.com:3545/live/canangatlive.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3906-294x165-FFFFFF.jpg" group-title="República Dominicana",Caoba TV HD
+https://host.streamingnation.live:3940/live/caobatvlive.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/XjGb2UM.png" group-title="República Dominicana",Carivision HD
+https://ss2.tvrdomi.com:1936/carivision/carivision/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DEUR7mB.png" group-title="República Dominicana",Cascara TV HD
+https://ss2.tvrdomi.com:1936/cascaratv/cascaratv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eQyjIgf.png" group-title="República Dominicana",CDN SD
+http://187.245.231.226:8000/play/a0ss/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eQyjIgf.png" group-title="República Dominicana",CDN Deportes HD [Dailymotion]
+https://www.dailymotion.com/video/xar1qcu
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eQyjIgf.png" group-title="República Dominicana",Cenovision SD 
+https://5790d294af2dc.streamlock.net/cenovision/cenovision/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/iHjdckl.png" group-title="República Dominicana",Cibaena TV SD 
+https://streamunoapp.com:3958/live/cibaenatvlive.m3u8
+
+#EXTINF:-1 tvg-logo="https://enhd.ar/wp-content/uploads/2022/01/0e4a83fc-ba5b-4f26-a333-31f8bd544bcb-300x260.jpeg" group-title="República Dominicana",Citrico TV HD
+https://edge.essastream.com/citricotv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://dominicanchannels.com/wp-content/uploads/ctnmas.jpg" group-title="República Dominicana",CNT Mas TV HD
+https://edge.essastream.com/cntmas/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CnAc7jU.png" group-title="República Dominicana",Coco TV HD
+https://edge.essastream.com/canalcocotv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZeUgLCa.png" group-title="República Dominicana",Colimdo TV HD
+https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZeUgLCa.png" group-title="República Dominicana",Colimdo TV HD [Opc.2]
+https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://colometv.com/assets/images/logo.png" group-title="República Dominicana",Colome TV HD 
+https://ss2.tvrdomi.com:1936/colometv/colometv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://colometv.com/assets/images/logo.png" group-title="República Dominicana",Constanza TV HD 
+https://183.giatvcdn.com/ssh101/ssh101/ctv8hd/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/D6gAezp.png" group-title="República Dominicana",Cotubanama TV HD 
+https://host.streamingnation.live/p/3588/hybrid/play.m3u8
+
+#EXTINF:-1 tvg-logo="https://dominicanchannels.com/wp-content/uploads/ccviison-1.png" group-title="República Dominicana", CV Vision TV HD
+https://eu1.servers10.com:8081/8128/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6ML2z17.png" group-title="República Dominicana", De Ultimo Minuto TV HD
+https://soportedvb.click:3620/live/deultimominutomedialive.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/Pw7ZUT1.jpg" group-title="República Dominicana", Del Pueblo TV HD
+https://vdopanel.jlahozconsulting.com:3869/hybrid/play.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/Y4ahiYu.png" group-title="República Dominicana", Ecovision TV HD
+https://streaming.grupomediosdelnorte.com:19360/ecovision/ecovision.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FnshExB.jpg" group-title="República Dominicana", El puerto TV HD
+https://5bf8041cb3fed.streamlock.net/PuertoTV/PuertoTV/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/VqxSsZD.png" group-title="República Dominicana", Elias Piña TV HD
+https://cloud2.streaminglivehd.com:1936/8078/8078/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nePOFZW.png" group-title="República Dominicana", Enntivision TV HD
+https://edge.essastream.com/enntivision/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gVtLpMD.png" group-title="República Dominicana", Entelevision TV HD
+https://stream.haislin.com/entelevision/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3508-294x165-FFFFFF.jpg" group-title="República Dominicana", Enterate RD HD
+https://5790d294af2dc.streamlock.net/enteraterd/enteraterd/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/U9OsybQ.jpg" group-title="República Dominicana", Entuno TV HD
+https://soportedvb.click:3442/live/entunotvlive.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zKWFgeQ.png" group-title="República Dominicana",RTVD 4 HD
 https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8
@@ -1789,19 +1897,14 @@ http://45.5.117.57:8200/play/a03o/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://tvabierta.net/005.png" group-title="República Dominicana",Telemicro 5 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
-#EXTVLCOPT:http-referrer=https://tvabierta.net/telemicro
-https://hls-us2.tvabierta.net/secure-hls/005.m3u8
+#EXTVLCOPT:http-referrer=https://telemicro.com.do/telemicro-en-vivo/
+https://live2.telemicro.com.do/abr/live/ref-a-live-telemicrocast-1080p/playlist_dvr.m3u8?platform=Win32&touch=0&dynamic=1
 
 #EXTINF:-1 tvg-logo="https://elseis.do/img/logo-header.png" group-title="República Dominicana",Canal 6 El Seis HD
 https://stream.elseis.do/canal6/live_1080.m3u8 
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/zKWFgeQ.png" group-title="República Dominicana",Antena 7 SD 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
-#EXTVLCOPT:http-referrer=https://tvabierta.net/antena7
-https://hls-us2.tvabierta.net/secure-hls/007.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/zKWFgeQ.png" group-title="República Dominicana",Antena 7 SD [Geo-Blocked]
-https://d3gie3ig6argu.cloudfront.net/ts:abr.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zKWFgeQ.png" group-title="República Dominicana",Antena 7 HD 
+https://d1jagpxpm5efql.cloudfront.net/0_3/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zKWFgeQ.png" group-title="República Dominicana",Telemedios 8 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
@@ -1847,13 +1950,17 @@ https://stream.haislin.com/14tv/index.m3u8
 #EXTVLCOPT:http-referrer=https://telemicro.com.do/digital-15-en-vivo/
 https://live4.telemicro.com.do/live/digital15cast_1080p/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2YvKhjW4/Quisqueya-17-AZUL.png" group-title="República Dominicana",Canal 17 RTVD HD
+https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://tse4.mm.bing.net/th/id/OIP.zHvhObceZlour4e8an2Z2gHaFj?r=0&pid=Api" group-title="República Dominicana",Canal Digital 18 SD
 https://ss2.tvrdomi.com:1936/ame47/ame47/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QE0XWLh.png" group-title="República Dominicana",Antena 21 SD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
-#EXTVLCOPT:http-referrer=https://tvabierta.net/antena21
-https://hls-us2.tvabierta.net/secure-hls/021.m3u8
+https://d1a97zgqlgov4d.cloudfront.net/2_3/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://canaldahd.com/wp-content/uploads/2023/03/cropped-canaldahdlogo-1.png" group-title="República Dominicana"Canalda 26 HD
+https://canalda.rgradio.net:3084/live/canaldalive.m3u8
 
 #EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/94f0e5b759ff96455c37eea1f4c736fd95ea131982c7a772e2ee02b73083ed52.png" group-title="República Dominicana",RNN 27 HD
 https://live.obitv.com.do/canal27.m3u8
@@ -1864,13 +1971,18 @@ https://edge.essastream.com/telecanal28/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/D6gAezp.png" group-title="República Dominicana",Canal 36 Cotubanama TV HD
 https://host.streamingnation.live/p/3588/hybrid/play.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jsi4qVb.jpg" group-title="República Dominicana",CCT Canal 49 HD
+https://cdnfox.hostlagarto.com/cct49/index.m3u8
+
 #EXTINF:-1 tvg-logo="" group-title="República Dominicana",Delta TV 50 HD
-https://cdnfox.hostlagarto.com/deltatv50/index.m3u8
+https://fox.hostlagarto.com:8081/deltatv50/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/WhgySAk.png" group-title="República Dominicana",Digital Vision 63 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
 https://ss2.tvrdomi.com:1936/digitalvision/digitalvision/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3780-294x165-FFFFFF.jpg" group-title="República Dominicana",Extra 86 TV HD
+https://video-eu1.streamerr.co/hls/sb77f834a54/live.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RvIkFxp.png" group-title="República Dominicana",Valle Nuevo TV HD
 https://stmv6.voxtvhd.com.br/vallenuevotv/vallenuevotv/playlist.m3u8
@@ -2847,10 +2959,10 @@ https://amg01546-amg01546c1-rakuten-gb-9592.playouts.now.amagi.tv/ts-eu-w1-n2/pl
 https://59ec5453559f0.streamlock.net/energytvfashion/smil:WEB/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HTxJBRY3/Miami-TV-Models.png" group-title="Fashion",MiamiTV Models
-https://158c4a71a80948ceb6c3c0696f90f164.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast-models/playlist.m3u8
+https://webstream.miamitv.com/miamitvmodels/_definst_/models/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/DPmG00DN/Miami-TV-Fashion.png" group-title="Fashion",MiamiTV Fashion
-https://cd3ab99e1e2247709dfc4c19848e7915.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast-fashion/playlist.m3u8
+https://webstream.miamitv.com/miamitvfashion/_definst_/fashion/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://meganetfun.com/storage/channel-logos/X9JsfOvXbgBGiVjXkUPDp35mW42qSRYmjjr6LsQS.png" group-title="Fashion",Plous TV 
 https://vcp.myplaytv.com/glowtv/glowtv/playlist.m3u8
@@ -3088,7 +3200,7 @@ https://183.giatvcdn.com/ssh101/ssh101/canal69tv/playlist.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/pantallaclasics/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/DbjywI3.png" group-title="Cine / Películas", Codigo TV [No 24/7](Rep. Dominicana)
-https://edge.essastream.com/codigotv/index.m3u8
+https://edge.essastream.com/codigotv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Q30mq4cv/PRITV.png" group-title="Cine / Películas", PRITV [No 24/7]
 https://183.giatvcdn.com/ssh101/ssh101/tv1251master/playlist.m3u8
@@ -3870,7 +3982,7 @@ https://5ab772334c39c.streamlock.net/live-calitv/_definst_/calitv1/playlist.m3u8
 https://rpn.bozztv.com/ses/tvge/tvge.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Entretenimiento / Cine / Series", Crom TV (Rep. Dominicana)
-https://fox.hostlagarto.com:8081/cromtv/index.m3u8
+https://fox.hostlagarto.com:8081/cromtv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/LdGZ8hkg/xtra-tv.png" group-title="Entretenimiento / Cine / Series", Xtra TV [No 24/7](Rep. Dominicana)
 https://edge.essastream.com/xtratv/index.m3u8
@@ -3909,7 +4021,7 @@ https://183.giatvcdn.com/ssh101/ssh101/apaninestv2025/playlist.m3u8
 https://183.giatvcdn.com/giatv/giatv-DELESTEENVIVO/DELESTEENVIVO/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KSquHTG.png" group-title="Entretenimiento / Cine / Series", Boreal (Internacional)
-https://edge.essastream.com/borealtelevision/tracks-v1a1/index.m3u8
+https://edge.essastream.com/borealtelevision/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Pzf2ZAW.png" group-title="Entretenimiento / Cine / Series", Red TVE Ventanas (Ecuador - Los Ríos)
 https://s2.tvdatta.com:3825/live/redtvelive.m3u8
@@ -3991,6 +4103,9 @@ https://webstream.miamitv.com/miamitvDJ/_definst_/miamitvDJ/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/PzznMmW1/Miami-TV-Music.png" group-title="Entretenimiento / Cine / Series",Miami TV Music
 https://webstream.miamitv.com/miamitvmusic/_definst_/miamitvmusic/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://miamitv.com/img/channels/fit/positivejamz.webp" group-title="Entretenimiento / Cine / Series",Miami TV Positive Jamz
+https://webstream.miamitv.com/positivejamz/_definst_/positivejamz/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://energy-tv.com/assets/img/canales/CanalDJ.jpg" group-title="Entretenimiento / Cine / Series",Energy TV DJ
 https://59ec5453559f0.streamlock.net/energytvDJ/smil:WEB/playlist.m3u8
@@ -6031,6 +6146,22 @@ https://edge.xn--tbnespaa-j3a.es/LiveApp/streams/tbnlive.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/uWhVKL3.png" group-title="Religiosos",Canal Diocesano Toledo (España)
 https://nlb2-live.emitstream.com/hls/5i3pxfuz4az356yu22ij/fragments/live-1000/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/uU01KHz.png" group-title="Religiosos",ADORAM (RD)
+https://183.giatvcdn.com/giatv/giatv-adoram/adoram/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KWvVLhc.png" group-title="Religiosos",Altanto TV (RD)
+https://stream.haislin.com/ls_j3BOKxBbUJ/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/en1vCZB.png" group-title="Religiosos",Bonao TV (RD)
+https://tele-stream.telecasa.net/live/st2/bonaotv-hd/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2PNw6BA.png" group-title="Religiosos",Cielo TV (RD)
+https://streaming.servervideo.net:1936/cielotv/cielotv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/MpTgJMJ.png" group-title="Religiosos",Claro Vision TV SD (RD)
+https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8
+
 
 
 
