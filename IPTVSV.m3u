@@ -2184,9 +2184,6 @@ https://streaming.ctvbolivia.com/app/ctv/ts:master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/U98Z5zn.png" group-title="Bolivia", Bolivisión LPZ (La Paz)
 http://190.181.61.93:8000/play/a00j/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/209672.png?1791344674" group-title="Bolivia", SPC Canal 15
-https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cECNvvr.png" group-title="Bolivia", RTP (La Paz)
 https://rtp.noxun.net/hls/stream.m3u8
 
@@ -2251,7 +2248,7 @@ https://www.dailymotion.com/video/xbpxgda
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YOr1Oac.png" group-title="Bolivia", FTV (La Paz)
 https://master.tucableip.com/ftvhd/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kx70Dk3Z/ptv.jpg" group-title="Bolivia",PTV OnLine
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Kx70Dk3Z/ptv.jpg" group-title="Bolivia",PTV OnLine [No 24/7]
 https://183.giatvcdn.com/giatv/giatv-PTVonLINE/PTVonLINE/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://unifranz.edu.bo/wp-content/themes/unifranz-web/public/images/logos/logo-light-min.442cee.svg" group-title="Bolivia", Unifranz [No 24/7]
@@ -2296,8 +2293,7 @@ https://st.deltaboliviainstitucion.org:3778/hybrid/play.m3u8
 #EXTVLCOPT:http-referrer=https://abyayala.tv.bo/en-vivo-2/
 https://seo.tv.bo/hls/AbyaYala.m3u8
 
-#EXTINF:-1 tvg-logo="https://micanal.ovh/profilePics/79-69e671c2d68f5.png" group-title="Bolivia", TVSXTV HD [No 24/7]
-https://micanal.ovh/livestreams/79.H2F2M0K99BWW.m3u8
+
 
 
 
