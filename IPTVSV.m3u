@@ -265,7 +265,10 @@ https://guastream.com:3954/multi_live/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/g23Ls8v2/Diseno-sin-titulo(3).png" group-title="Guatemala", GTV HD [No 24/7] (Guatemala) [Opc.2]
 https://guastream.com:3954/live/canalgtvlive.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/INKZvlN.png" group-title="Guatemala", Canal 13 HD [No 24/7](Esquipulas)
+#EXTINF:-1 tvg-logo="" group-title="Guatemala", Canal 13 HD [No 24/7] (Chiquimula)
+https://vs20.live.opencaster.com/canal13tlcom_bef56183/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/INKZvlN.png" group-title="Guatemala", Canal 13 HD [No 24/7] (Esquipulas)
 https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6bdj2BV.jpg" group-title="Guatemala", Multivisión Canal 3 [No 24/7]
