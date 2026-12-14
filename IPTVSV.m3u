@@ -565,7 +565,7 @@ https://183.giatvcdn.com/giatv/giatv-Supercanal/Supercanal/playlist.m3u8
 https://tvstream.conexionpositivaradio.com/memfs/69239c4d-4116-4f4f-b065-bf17e81b1411.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5xw86wu.png" group-title="Costa Rica",Los Santos TV (Zona de los Santos)[No 24/7]
-https://lstv.duckdns.org:449/hls/lstv.m3u8
+https://tiquiciatv.com/hls/lstv.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/XvktUBB.jpg" group-title="Costa Rica",Zurquí TV HD [No 24/7](Pococí - Limón)
 https://videoserver.tmcreativos.com:19360/gesfnvpamn/gesfnvpamn.m3u8
@@ -867,9 +867,6 @@ http://179.1.5.146:8080/asucap_srt.html
 #EXTINF:-1 tvg-logo="https://i.imgur.com/vPwiJTw.png" group-title="Colombia", TeveColombia HD [No 24/7] (Nacional)
 https://cloud6.livescast.com:3900/live/tevecolombialive.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/27Pzdvw/cropped-TELESANGIL-LOGO-1.png" group-title="Colombia", Telesangil HD [No 24/7](San Gil - Santander)
-https://183.giatvcdn.com/ssh101/ssh101/telesangil/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ODMa27W.jpg" group-title="Colombia", Canal Más Televisión [No 24/7] (La Dorada - Caldas)
 https://movil.ejeserver.com/live/teledoradahd.m3u8
 
@@ -1041,7 +1038,7 @@ https://video.compuwebecuador.com:3323/stream/play.m3u8
 https://cloud37.ecuatel.com/ciracutv/live/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oukGx28.png" group-title="Ecuador", Curiquingue TV HD (Pichincha)
-https://live.teve.pro/live/oscar-martinez/index.m3u8?cookieCheck=1
+https://live.teve.pro/live/oscar-martinez/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/TIH3zlP.png" group-title="Ecuador", El Sol Network TV HD [No 24/7] (Machala)
 https://streamtv.wnetwork.app/elsolnetworktv.m3u8
@@ -1425,9 +1422,6 @@ https://pantera1-100gb-cl-movistar.dps.live/tvquellon/tvquellon.smil/playlist.m3
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LvzLg33.png" group-title="Chile", UTalca TV HD (Campus TV - Talca / Maule)
 https://pantera1-100gb-cl-movistar.dps.live/campustv/campustv.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/LvzLg33.png" group-title="Chile", La Mix TV HD (Maule)
-https://183.giatvcdn.com/ssh101/ssh101/lamixtv/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ZJNSpfZ.png" group-title="Chile", UTV Universidad Autónoma HD (Temuco / Santiago / Talca)
 https://v2.tustreaming.cl/utv/index.m3u8
 
@@ -1588,9 +1582,6 @@ http://190.7.19.206:8098/play/a0mc/index.m3u8
 
 #EXTINF:-1 tvg-id="CiudadMagazine.ar" tvg-logo="https://i.imgur.com/V1xZV72.png" group-title="Argentina", Ciudad Magazine HD (Buenos Aires) [No 24/7] [Opc.3]
 http://200.219.40.1:8000/play/a02h/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/QIGSf4L.png" group-title="Argentina", Litus TV [No 24/7](Santa Fe)
-https://edge.enhdtv.com/litustv/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PjlAB6x.jpg" group-title="Argentina",Telecreativa Lanus [No 24/7]
 https://panel.host-live.com:19360/8012/8012.m3u8
@@ -2248,9 +2239,6 @@ https://www.dailymotion.com/video/xbpxgda
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YOr1Oac.png" group-title="Bolivia", FTV (La Paz)
 https://master.tucableip.com/ftvhd/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Kx70Dk3Z/ptv.jpg" group-title="Bolivia",PTV OnLine [No 24/7]
-https://183.giatvcdn.com/giatv/giatv-PTVonLINE/PTVonLINE/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://unifranz.edu.bo/wp-content/themes/unifranz-web/public/images/logos/logo-light-min.442cee.svg" group-title="Bolivia", Unifranz [No 24/7]
 https://live.enhdtv.com:8081/8192/index.m3u8
 
@@ -2260,9 +2248,6 @@ http://streamer1.streamhost.org:1935/salive/GMIredadvenirm/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MLwLlWl.png" group-title="Bolivia",XTOTV
 #EXTVLCOPT:http-referrer=https://www.sccbolivia.com/
 http://190.104.15.135/0.ts
-
-#EXTINF:-1 tvg-logo="" group-title="Bolivia",Red Chuquisaqueña
-https://183.giatvcdn.com/ssh101/ssh101/bolivianews/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/BTV_logo_2026.png" group-title="Bolivia",Bolivia TV SD
 http://167.250.133.214:8000/play/a026
@@ -5577,7 +5562,7 @@ http://201.207.54.159:8000/play/a06m/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/WLSauIE.png" group-title="Deportes",SBT (BR)
 https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/wLjSSo2.jpg" group-title="Deportes", Multivisión Sports -Clasicos- (Guatemala) [No 24/7]
+#EXTINF:-1 tvg-logo="https://i.imgur.com/wLjSSo2.jpg" group-title="Deportes", Multivisión Sports (Guatemala) [No 24/7]
 https://stream.digitalgt.com:3605/live/multivisionsportslive.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CQpuBeQ.png" group-title="Deportes",TVQ Sports [No 24/7 ] (Guatemala)
