@@ -133,8 +133,8 @@ https://service.cdn-stream.com/wow/wow_tv/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-id="Canal3.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-3-Guatemala-en-VIVO-Online-en-directo-1068x601.png" group-title="Guatemala",Canal 3 El Super Canal SD [Geo-blocked]
-https://guastream.com:3210/stream/play.m3u8
+#EXTINF:-1 tvg-id="Canal3.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-3-Guatemala-en-VIVO-Online-en-directo-1068x601.png" group-title="Guatemala",Canal 3 El Super Canal SD
+https://ddycmnicl95kp.cloudfront.net/live/i8bocdjcqa5r/master.m3u8
 
 #EXTINF:-1 tvg-id="Canal3.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-3-Guatemala-en-VIVO-Online-en-directo-1068x601.png" group-title="Guatemala",Canal 3 El Super Canal SD [Opc.2]
 http://181.119.177.253:8000/play/a03o/index.m3u8
@@ -142,8 +142,8 @@ http://181.119.177.253:8000/play/a03o/index.m3u8
 #EXTINF:-1 tvg-id="Canal3.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-3-Guatemala-en-VIVO-Online-en-directo-1068x601.png" group-title="Guatemala",Canal 3 El Super Canal SD [Opc.3]
 http://45.5.118.152:8000/play/a0ab/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal7-Televisiete.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Televisiete-Guatemala-en-vivo-Online.png" group-title="Guatemala",Canal 7 Televisiete SD [Geo-blocked]
-https://guastream.com:3695/stream/play.m3u8
+#EXTINF:-1 tvg-id="Canal7-Televisiete.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Televisiete-Guatemala-en-vivo-Online.png" group-title="Guatemala",Canal 7 Televisiete SD
+https://ddycmnicl95kp.cloudfront.net/live/hm8maie2jnn2/master.m3u8
 
 #EXTINF:-1 tvg-id="Canal7-Televisiete.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Televisiete-Guatemala-en-vivo-Online.png" group-title="Guatemala",Canal 7 Televisiete SD [Opc.2]
 http://181.119.177.253:8000/play/a03n/index.m3u8
@@ -176,10 +176,13 @@ http://190.61.101.11:7050/play/a07f/index.m3u8?hls
 https://ddycmnicl95kp.cloudfront.net/live/by1ualyjwslr/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://alba-gt-tn23.cdn.mediatiquepress.com/wp-content/uploads/2022/12/cropped-Logo-TN23-01-e1679410540114-256x256.png" group-title="Guatemala",TN23 SD (Nacional) [Opc.2]
-https://guastream.com:3751/stream/play.m3u8
+http://200.115.120.1:8000/play/ca104/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://alba-gt-tn23.cdn.mediatiquepress.com/wp-content/uploads/2022/12/cropped-Logo-TN23-01-e1679410540114-256x256.png" group-title="Guatemala",TN23 SD (Nacional) [Opc.3]
+http://45.5.117.57:8200/play/a05f/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.tvguatemalaenvivo.com/upload/TVGT-PLUS.png" group-title="Guatemala",TVGT PLUS HD (Nacional)
-https://guastream.com:3905/stream/play.m3u8
+https://stream.tvgtmedios.com/tvgt/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BtGK7iZ.png" group-title="Guatemala",A+ Guate HD
 http://179.60.224.196:8000/play/a0e2/index.m3u8
@@ -1951,7 +1954,7 @@ https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zKWFgeQ.png" group-title="República Dominicana",RTVD 4 HD [Opc.2]
 http://45.5.117.57:8200/play/a03o/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://tvabierta.net/005.png" group-title="República Dominicana",Telemicro 5 SD
+#EXTINF:-1 tvg-logo="https://tvabierta.net/005.png" group-title="República Dominicana",Telemicro 5 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
 #EXTVLCOPT:http-referrer=https://telemicro.com.do/telemicro-en-vivo/
 https://live2.telemicro.com.do/abr/live/ref-a-live-telemicrocast-1080p/playlist_dvr.m3u8?platform=Win32&touch=0&dynamic=1
@@ -1974,15 +1977,15 @@ https://www.dailymotion.com/video/x7gy059
 https://www.dailymotion.com/video/x8mwmvs
 
 #EXTINF:-1 tvg-id="TeleAntillas.dr" tvg-logo="https://i.imgur.com/G1pJZkC.png" group-title="República Dominicana",Tele Antillas SD [Opc.2]
-http://191.97.9.124:8877/play/a04l/index.m3u8
+http://45.184.103.250:8888/play/a0mi/index.m3u8
 
 #EXTINF:-1 tvg-id="TeleAntillas.dr" tvg-logo="https://i.imgur.com/G1pJZkC.png" group-title="República Dominicana",Tele Antillas SD [Opc.3]
 http://200.59.191.177:8000/play/a0mi/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="Telesistema11.dr" tvg-logo="https://i.imgur.com/ZzeZKCu.png" group-title="República Dominicana",Telesistemas 11 SD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
-#EXTVLCOPT:http-referrer=https://tvabierta.net/telesistema
-https://hls-us2.tvabierta.net/secure-hls/011.m3u8
+#EXTVLCOPT:http-referrer=https://telesistema11.com.do/
+https://www.dailymotion.com/video/x80ac48
 
 #EXTINF:-1 tvg-id="Telesistema11.dr" tvg-logo="https://i.imgur.com/ZzeZKCu.png" group-title="República Dominicana",Telesistema 11 SD [Opc.2]
 http://181.78.61.202:8000/play/a03n
@@ -1994,11 +1997,6 @@ http://187.245.231.227:8000/play/a0ro/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
 #EXTVLCOPT:http-referrer=https://telemicro.com.do/telecentro-en-vivo/
 https://live2.telemicro.com.do/live/telecentrocast_1080p/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/F17zNXh.png" group-title="República Dominicana",Telecentro 13 HD [Opc.2]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
-#EXTVLCOPT:http-referrer=https://tvabierta.net/telecentro
-https://hls-us2.tvabierta.net/secure-hls/013.m3u8
 
 #EXTINF:-1 tvg-logo="https://tvabierta.net/014.png" group-title="República Dominicana", Catorce  TV
 https://stream.haislin.com/14tv/index.m3u8
@@ -2051,10 +2049,7 @@ https://streaming.telecablecentral.com.do/ReadyTV/ReadyHD/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/uODDaEY.png" group-title="República Dominicana",Mi Turno TV HD
 https://video.udwn.net:19360/miturnotv/miturnotv.m3u8
 
-#EXTINF:-1 tvg-id="Telemicro.dr" tvg-logo="https://i.imgur.com/WhgySAk.png" group-title="República Dominicana",TeleMicro SD 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
-#EXTVLCOPT:http-referrer=https://telemicro.com.do/telemicro-en-vivo/
-https://live2.telemicro.com.do/live/55/playlist.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://canaldelsol.com/img/logo-canaldelsol.png" group-title="República Dominicana",Canal del Sol HD
 https://stream.canaldelsol.com/sol26/master.m3u8
@@ -3387,8 +3382,8 @@ http://181.78.197.59:8000/play/a07e/index.m3u8
 #EXTINF:-1 tvg-id="HBO2.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="Cine / Películas Premium",HBO2 HD [Opc.3]
 http://186.33.1.71:8000/play/a00c/index.m3u8
 
-#EXTINF:-1 tvg-id="HBOPlus.ni" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" group-title="Cine / Películas Premium",HBO Plus SD (Opc.1)
-http://200.59.191.177:8000/play/a00m/index.m3u8?hls
+#EXTINF:-1 tvg-id="HBOPlus.ni" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" group-title="Cine / Películas Premium",HBO Plus HD
+http://181.119.110.231:8080/play/a01a/index.m3u8
 
 #EXTINF:-1 tvg-id="HBOPlus.ni" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" group-title="Cine / Películas Premium",HBO Plus HD (Opc.2)
 http://45.5.117.188:8000/play/a011/index.m3u8
@@ -4067,6 +4062,9 @@ https://www.youtube.com/watch?v=4-fLGJ-UI9Y
 
 #EXTINF:-1 tvg-logo="https://yt3.ggpht.com/tx4afm9bWNllTUkV8E3U58W_d62DVeU7gsefruYuDhnC1HAnHdTThD3Uz4c03PM5Aea1BM_4lA=s68-c-k-c0x00ffffff-no-rj" group-title="Entretenimiento / Cine / Series",La Cascara TV (Youtube)
 https://www.youtube.com/watch?v=hhPiK9Su6NU
+
+#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/794a1a_8103164897ab4379ae5105ce4f2fdf94~mv2.png/v1/fill/w_458,h_302,al_c,q_85,usm_2.00_1.00_0.00,enc_avif,quality_auto/ChatGPT%20Image%2018%20jun%202026%2C%2002_39_27%20p_m_.png" group-title="Entretenimiento / Cine / Series",GTV Online
+https://video0.rogohosting.com:19360/gproducciones/gproducciones.m3u8
 
 #EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/02/10/06/1770678354917/163a846ac13f_480_270.png" group-title="Entretenimiento / Cine / Series",EPA TV
 https://live-evg10.tv360.bitel.com.pe/bitel/epatv/playlist.m3u8
@@ -5738,7 +5736,7 @@ http://181.78.79.131:8000/play/a0mo
 http://205.235.6.29:8000/play/a104/index.m3u8?hls
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="Deportes",TNT Sports Premium[Opc.2]
-http://200.59.191.177:8000/play/a0o9/index.m3u8?hls
+http://190.83.15.112:8000/play/a09e/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="Deportes",TNT Sports Premium[Opc.3]
 http://190.108.83.69:8000/play/a03i/index.m3u8
