@@ -4963,8 +4963,8 @@ http://181.66.249.246:8000/play/a0fh/index.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.ni" group-title="Infantiles" tvg-logo="https://i.imgur.com/E84jnP8.png",Nickelodeon HD (Opc.2)
 http://190.60.60.114:8000/play/a036/index.m3u8
 
-#EXTINF:-1 tvg-id="Nickelodeon.ni" group-title="Infantiles" tvg-logo="https://i.imgur.com/E84jnP8.png",Nickelodeon HD (Opc.3)
-http://201.240.104.137:8000/play/niki/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.ni" group-title="Infantiles" tvg-logo="https://i.imgur.com/E84jnP8.png",Nickelodeon SD (Opc.3)
+http://38.236.104.254:51002/play/a004/index.m3u8
 
 #EXTINF:-1 tvg-id="NickJr.gt" group-title="Infantiles" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",Nick JR HD (Opc.1)
 http://138.99.179.64:8000/play/a03y/index.m3u8
