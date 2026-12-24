@@ -329,8 +329,11 @@ https://www.dailymotion.com/video/x81za5c
 #EXTINF:-1 tvg-id="Canal5.hn" tvg-logo="https://i.imgur.com/4hEYFa9.png" group-title="Honduras",Canal 5 El Líder HD (Nacional)
 https://mdstrm.com/live-stream-playlist/6287fdc9303e3008289ab711.m3u8
 
-#EXTINF:-1 tvg-id="Canal5.hn" tvg-logo="https://i.imgur.com/4hEYFa9.png" group-title="Honduras",Canal 5 El Líder HD (Nacional)[Opc.2]
-http://190.61.101.11:7050/play/a070/index.m3u8?hls
+#EXTINF:-1 tvg-id="Canal5.hn" tvg-logo="https://i.imgur.com/4hEYFa9.png" group-title="Honduras",Canal 5 El Líder SD (Nacional)[Opc.2]
+http://181.119.177.253:8000/play/a06g/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal5.hn" tvg-logo="https://i.imgur.com/4hEYFa9.png" group-title="Honduras",Canal 5 El Líder SD (Nacional)[Opc.2]
+http://187.245.231.228:8000/play/a0sn/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal11.hn" tvg-logo="https://i.imgur.com/Sht2Rd4.png" group-title="Honduras",Canal 11 HD (Nacional)
 https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/canal11hn/canal11hn.smil/playlist.m3u8
@@ -345,7 +348,7 @@ http://45.5.117.187:8000/play/a01c/index.m3u8
 https://mdstrm.com/live-stream-playlist/6287fda8ea3b8b397d1ca2ed.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Y1t8xkL.png" group-title="Honduras",Deportes TVC SD 
-http://190.61.101.11:7050/play/a06t/index.m3u8?hls
+http://190.61.114.244:8417/play/a0a2/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Y1t8xkL.png" group-title="Honduras",Deportes TVC SD [Opc.2]
 http://181.119.177.253:8000/play/a06d/index.m3u8
@@ -493,9 +496,6 @@ https://cdn01.teletica.com/TeleticaLiveStream/Stream/playlist_dvr.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ctnvE3c.png" group-title="Costa Rica",TELETICA 7 HD [Opc.2]
 http://45.163.139.42:8000/play/a02k/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ctnvE3c.png" group-title="Costa Rica",TELETICA 7 HD [Opc.3]
-http://190.61.101.11:7050/play/a07t/index.m3u8?hls
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nefPi2Y.png" group-title="Costa Rica",Canal 8 Multimedios HD (Nacional)
 https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
 
@@ -525,7 +525,7 @@ http://181.119.110.231:8080/play/a03x/index.m3u8
 http://45.5.117.57:8200/play/a02i/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/1JznRxPL/MC.png" group-title="Costa Rica",MultiCinema[Opc.3]
-http://181.78.61.202:8000/play/a03o
+http://38.95.86.24:61400/play/a037/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/300c1ZH.png" group-title="Costa Rica",¡OPA! HD (Nacional)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
@@ -754,13 +754,16 @@ http://181.78.8.199:8000/play/a0az/index.m3u8
 http://181.78.21.171:8000/play/a043/index.m3u8
 
 #EXTINF:-1 group-title="Colombia" tvg-logo="https://i.imgur.com/SrMPTfc.png",RCN2 HD
-http://181.225.190.242:8000/play/a02o
+http://177.253.236.34:8000/play/a076/index.m3u8
 
-#EXTINF:-1 group-title="Colombia" tvg-logo="https://i.imgur.com/SrMPTfc.png",RCN2 HD[Opc.2]
+#EXTINF:-1 group-title="Colombia" tvg-logo="https://i.imgur.com/SrMPTfc.png",RCN2 HD [Opc.2]
 http://152.231.29.139:8000/play/a0jw/index.m3u8
 
-#EXTINF:-1 group-title="Colombia" tvg-logo="https://i.imgur.com/WbfdJbk.png",Caracol HD [Opc.1]
-http://181.225.190.242:8000/play/a00p
+#EXTINF:-1 group-title="Colombia" tvg-logo="https://i.imgur.com/SrMPTfc.png",RCN2 HD [Opc.3]
+http://186.116.5.61:8000/play/a05w/index.m3u8
+
+#EXTINF:-1 group-title="Colombia" tvg-logo="https://i.imgur.com/WbfdJbk.png",Caracol HD
+http://152.231.29.130:8000/play/a0em/index.m3u8
 
 #EXTINF:-1 group-title="Colombia" tvg-logo="https://i.imgur.com/WbfdJbk.png",Caracol HD [Opc.2]
 http://181.78.21.171:8000/play/a07x/index.m3u8
@@ -768,7 +771,7 @@ http://181.78.21.171:8000/play/a07x/index.m3u8
 #EXTINF:-1 group-title="Colombia" tvg-logo="https://i.imgur.com/WbfdJbk.png",Caracol SD [Opc.3]
 http://181.79.87.130:8000/play/a07t/index.m3u8
 
-#EXTINF:-1 group-title="Colombia" tvg-logo="https://i.imgur.com/Fww94l9.png",Caracol2 HD [Opc.1]
+#EXTINF:-1 group-title="Colombia" tvg-logo="https://i.imgur.com/Fww94l9.png",Caracol2 HD
 http://152.231.29.139:8000/play/a0jz/index.m3u8
 
 #EXTINF:-1 group-title="Colombia" tvg-logo="https://i.imgur.com/Fww94l9.png",Caracol2 HD [Opc.2]
@@ -892,9 +895,6 @@ http://38.190.4.166:8000/play/a09x/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LNl2o9q.jpg" group-title="Colombia", CNC Medellin HD 
 http://181.78.71.71:18000/play/a0ci/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/LNl2o9q.jpg" group-title="Colombia", CNC Medellin HD [Opc.2]
-http://181.225.190.242:8000/play/a010
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LNl2o9q.jpg" group-title="Colombia", CNC Quindio HD 
 http://181.78.15.155:9800/play/a00b
@@ -1347,7 +1347,7 @@ https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd
 https://redirector.dps.live/hls/13cl/playlist.m3u8?ChileTv
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/JWbkFrrC/Canal-13-2018.png" group-title="Chile",Canal 13 HD (Nacional) (Opc.2)
-http://190.109.31.220:8000/play/a12e/index.m3u8
+http://190.60.41.207:7025/play/a08p/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/JWbkFrrC/Canal-13-2018.png" group-title="Chile",Canal 13 HD (Nacional) (Opc.3)
 http://181.174.231.129:8000/play/a0lk
@@ -2857,14 +2857,14 @@ http://45.4.3.177:9999/play/a0ge
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/RVYgh7h9/ETC-Logo.png" group-title="Anime",ETC TV (Chile) [Opc.3]
 http://38.56.111.14:8000/play/a00k/index.m3u8
 
-#EXTINF:-1 tvg-id="BitMe.ni" tvg-logo="https://i.imgur.com/79hrcx8.png" group-title="Anime",Bitme HD (México) [Opc.1]
+#EXTINF:-1 tvg-id="BitMe.ni" tvg-logo="https://i.imgur.com/79hrcx8.png" group-title="Anime",Bitme HD (México)
 http://181.78.8.199:8000/play/a0ga/index.m3u8
 
 #EXTINF:-1 tvg-id="BitMe.ni" tvg-logo="https://i.imgur.com/79hrcx8.png" group-title="Anime",Bitme HD (México) [Opc.2]
 http://186.148.175.138:8000/play/a097
 
 #EXTINF:-1 tvg-id="BitMe.ni" tvg-logo="https://i.imgur.com/79hrcx8.png" group-title="Anime",Bitme HD (México) [Opc.3]
-http://181.225.190.242:8000/play/a00d
+http://38.236.104.19:51002/play/a0fa/index.m3u8
 
 #EXTINF:-1 group-title="Anime" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png",Adult Swim SD (Opc.1)
 http://186.33.1.71:8000/play/a0g4/index.m3u8
@@ -3453,8 +3453,8 @@ http://181.119.64.254:45000/play/a022/index.m3u8
 #EXTINF:-1 tvg-id="Cinemax.sv" group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/cZWoJWD.png",Cinemax SD [Opc.3]
 http://190.108.83.69:8000/play/a06s/index.m3u8
 
-#EXTINF:-1 group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/ZgP2hE3.png",Cine Familiar HD (Opc.1)
-http://181.225.190.242:8000/play/a00w
+#EXTINF:-1 group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/ZgP2hE3.png",Cine Familiar HD
+http://209.45.68.178:2220/play/a03w/index.m3u8
 
 #EXTINF:-1 group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/ZgP2hE3.png",Cine Familiar HD (Opc.2)
 http://45.226.205.243:48000/play/a0e7/index.m3u8
@@ -3462,17 +3462,17 @@ http://45.226.205.243:48000/play/a0e7/index.m3u8
 #EXTINF:-1 group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/ZgP2hE3.png",Cine Familiar HD (Opc.3)
 http://190.60.47.182:8000/play/a0bw/index.m3u8
 
-#EXTINF:-1 group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/tC3jGd4.png",Cine Premium HD (Opc.1)
-http://181.225.190.242:8000/play/a00y
+#EXTINF:-1 group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/tC3jGd4.png",Cine Premium HD 
+http://45.163.204.6:8000/play/a049/index.m3u8
 
 #EXTINF:-1 group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/tC3jGd4.png",Cine Premium HD (Opc.2)
-http://181.78.61.202:8000/play/a03t
+http://38.253.117.42:8000/play/600/index.m3u8
 
 #EXTINF:-1 group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/tC3jGd4.png",Cine Premium HD (Opc.3)
 http://45.167.1.138:8000/play/a06s
 
-#EXTINF:-1 group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/tfgyfrw.png",Cine Hispano HD (Opc.1)
-http://181.225.190.242:8000/play/a00x
+#EXTINF:-1 group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/tfgyfrw.png",Cine Hispano HD
+http://45.226.205.97:48000/play/a08g/index.m3u8
 
 #EXTINF:-1 group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/tfgyfrw.png",Cine Hispano HD (Opc.2)
 http://190.60.47.182:8000/play/a0bv/index.m3u8
@@ -3499,7 +3499,7 @@ http://45.167.1.136:8000/play/a02r
 http://186.33.1.71:8000/play/a0jv/index.m3u8
 
 #EXTINF:-1 tvg-id="GoldenEdge.cr" tvg-logo="https://i.imgur.com/SlSbcp3.png" group-title="Cine / Películas Premium",Golden EDGE HD
-http://181.78.61.202:8000/play/a02s
+http://38.236.104.163:51002/play/a09n/index.m3u8
 
 #EXTINF:-1 tvg-id="GoldenEdge.cr" tvg-logo="https://i.imgur.com/SlSbcp3.png" group-title="Cine / Películas Premium",Golden EDGE HD (Opc.2)
 http://38.224.48.4:8000/play/a0s3/index.m3u8
@@ -3571,7 +3571,7 @@ http://190.108.83.69:8000/play/a00v/index.m3u8
 http://200.59.191.177:8000/play/a0qd/index.m3u8?hls
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/B5UN7C8.png" group-title="Cine / Películas Premium",Azteca Cinema HD
-http://181.225.190.242:8000/play/a006
+http://177.74.205.189:8000/play/a013/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/B5UN7C8.png" group-title="Cine / Películas Premium",Azteca Cinema HD [Opc.2]
 http://186.148.175.138:8000/play/a055
@@ -3784,8 +3784,8 @@ http://186.148.175.138:8000/play/a056
 #EXTINF:-1 tvg-id="AzCorazon.sv" tvg-logo="https://i.imgur.com/KIpSdQC.png" group-title="Entretenimiento Premium",Azcorazon HD [Opc.2]
 http://181.119.177.253:8000/play/a01k/index.m3u8
 
-#EXTINF:-1 tvg-id="AzCorazon.sv" tvg-logo="https://i.imgur.com/KIpSdQC.png" group-title="Entretenimiento Premium",Azcorazon HD [Opc.3]
-http://181.225.190.242:8000/play/a008
+#EXTINF:-1 tvg-id="AzCorazon.sv" tvg-logo="https://i.imgur.com/KIpSdQC.png" group-title="Entretenimiento Premium",Azcorazon SD [Opc.3]
+http://45.167.1.139:8000/play/a014
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MJzuRAN.png" group-title="Entretenimiento Premium", RCN Mas + HD (Colombia)
 https://rcntv-rcnmas-1-us.plex.wurl.tv/playlist.m3u8
@@ -4526,7 +4526,7 @@ http://186.33.7.209:8010/play/a049/index.m3u8
 http://186.148.196.100:8000/play/a00r
 
 #EXTINF:-1 tvg-id="DiscoveryTurbo.ni" tvg-logo="https://i.imgur.com/1pQPxu3.png" group-title="Documentales y Cultura",Discovery Turbo SD [Opc.2]
-http://181.78.61.202:8000/play/a02f
+http://186.116.5.61:8000/play/a02s/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryTurbo.ni" tvg-logo="https://i.imgur.com/1pQPxu3.png" group-title="Documentales y Cultura",Discovery Turbo HD [Opc.3]
 http://186.148.175.138:8000/play/a05l
@@ -4604,7 +4604,7 @@ http://186.33.47.113:8000/play/a08d/index.m3u8
 http://190.117.20.34:8000/play/a0e4/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png" group-title="Documentales y Cultura",H2 SD
-http://181.225.190.242:8000/play/a023
+http://187.249.105.226:8500/play/a02x/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png" group-title="Documentales y Cultura",H2 HD [Opc.2]
 http://181.78.8.199:8000/play/a0ag/index.m3u8
@@ -4628,8 +4628,7 @@ http://186.148.196.100:8000/play/a00p
 http://179.60.224.196:8000/play/a0f3/index.m3u8
 
 #EXTINF:-1 tvg-id="TLC.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Documentales y Cultura",TLC HD [Opc.3]
-http://181.225.190.242:8000/play/a03e
-
+http://177.74.205.189:8000/play/a00a/index.m3u8
 
 
 
@@ -5525,7 +5524,7 @@ http://45.167.1.137:8000/play/a05u
 http://181.119.177.253:8000/play/a0cy/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.freepnglogos.com/uploads/hd-fox-blue-logo-png-6.png" group-title="FOX",FOX ESA HD
-http://181.65.191.173:8069/play/a0gq
+http://201.207.54.159:8000/play/a0d3/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.freepnglogos.com/uploads/hd-fox-blue-logo-png-6.png" group-title="FOX",FOX ESA HD (Opc.2)
 http://186.33.0.57:8000/play/a069/index.m3u8
@@ -5627,7 +5626,7 @@ https://d1rqgw5gocwo9i.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae04
 https://d1rqgw5gocwo9i.cloudfront.net/10009/99951459/hls/master.m3u8?ads.xumo_channelId=99951459
 
 #EXTINF:-1 group-title="Deportes" tvg-logo="https://canvas-lb.tubitv.com/opts/MPS2aN2-BeVSwg==/2af69a6e-29ec-4543-842a-50650368d973/CHgQeDoFMS4xLjlAAQ==",Azteca Deportes Network HD
-http://181.225.190.242:8000/play/a009
+http://186.148.175.138:8000/play/a057
 
 #EXTINF:-1 group-title="Deportes" tvg-logo="https://canvas-lb.tubitv.com/opts/MPS2aN2-BeVSwg==/2af69a6e-29ec-4543-842a-50650368d973/CHgQeDoFMS4xLjlAAQ==",Azteca Deportes Network SD 
 http://170.244.209.30:8000/play/a13v/index.m3u8
@@ -5984,8 +5983,8 @@ http://200.62.232.50:3542/play/a0gl/index.m3u8
 #EXTINF:-1 tvg-id="ESPN2.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="ESPN",ESPN 2 HD
 http://38.250.175.33:8199/play/a07j/index.m3u8
 
-#EXTINF:-1 tvg-id="ESPN3.gt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="ESPN",ESPN 3 SD
-http://181.78.61.202:8000/play/a01n
+#EXTINF:-1 tvg-id="ESPN3.gt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="ESPN",ESPN 3 HD
+http://200.10.30.241:8000/play/a0b1/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN4.ni" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="ESPN",ESPN 4 HD
 http://138.117.110.151:8000/play/a0ha/index.m3u8
@@ -6005,8 +6004,8 @@ http://38.52.200.209:8000/play/a08y/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="ESPN",ESPN 7 
 http://190.61.43.123:45000/play/a07m/index.m3u8
 
-#EXTINF:-1 tvg-id="ESPN.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="ESPN",ESPN SD (Opc.2)
-http://181.78.61.202:8000/play/a01i
+#EXTINF:-1 tvg-id="ESPN.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="ESPN",ESPN HD (Opc.2)
+http://190.97.187.228:8000/play/a06e
 
 #EXTINF:-1 tvg-id="ESPN2.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="ESPN",ESPN 2 (Opc.2)
 http://181.66.249.246:8000/play/a0ff/index.m3u8
@@ -6015,7 +6014,7 @@ http://181.66.249.246:8000/play/a0ff/index.m3u8
 http://190.60.60.114:8000/play/a03w/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN4.ni" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="ESPN",ESPN 4 HD (Opc.2)
-http://181.78.61.202:8000/play/a01j
+http://38.3.162.3:18009/play/a0hu/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="ESPN",ESPN 5 SD (Opc.2)
 http://192.141.98.91:8000/play/a1om/index.m3u8
