@@ -3835,8 +3835,8 @@ http://181.224.255.210:8001/play/a0qn/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Wv7jSHmv/AMC-SERIES-1.png" group-title="Entretenimiento Premium",AMC Series SD [Opc.2]
 http://186.148.196.100:8000/play/a02u
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Wv7jSHmv/AMC-SERIES-1.png" group-title="Entretenimiento Premium",AMC Series SD [Opc.3]
-http://45.186.254.75:8000/play/a08l/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Wv7jSHmv/AMC-SERIES-1.png" group-title="Entretenimiento Premium",AMC Series HD [Opc.3]
+http://190.68.12.92:8000/play/a06h/index.m3u8
 
 #EXTINF:-1 tvg-id="AMC.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="Entretenimiento Premium",AMC HD
 http://181.224.255.210:8001/play/a0f7/index.m3u8?hls
@@ -4618,8 +4618,8 @@ http://179.1.139.84:8000/play/a0kt/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Documentales y Cultura",Nat Geo HD [Opc.2]
 http://181.224.255.210:8001/play/a0m2/index.m3u8?hls
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Documentales y Cultura",Nat Geo SD [Opc.3]
-http://181.224.200.5:2277/play/5684/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Documentales y Cultura",Nat Geo HD [Opc.3]
+http://38.236.104.145:51002/play/a0gf/index.m3u8
 
 #EXTINF:-1 tvg-id="TLC.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Documentales y Cultura",TLC SD
 http://186.148.196.100:8000/play/a00p
@@ -4873,7 +4873,13 @@ http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?devi
 https://moonbug-rokuus.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/u3yujUd.png" group-title="Infantiles",Semillitas TV
-http://190.61.101.11:7050/play/a08f/index.m3u8?hls
+http://187.245.231.228:8000/play/a0li/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/u3yujUd.png" group-title="Infantiles",Semillitas TV [Opc.2]
+http://45.130.161.15:8000/play/a01t/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/u3yujUd.png" group-title="Infantiles",Semillitas TV [Opc.3]
+http://187.245.231.226:8000/play/a0li/index.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Infantiles",Canal IPE (Peru)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
@@ -4893,13 +4899,26 @@ https://newidco-babysharktv-1-eu.rakuten.wurl.tv/playlist.m3u8
 https://jmp2.uk/stvp-ES5000001CS
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/YF0dppZ2/plimplim.png" group-title="Infantiles",Plim Plim TV
-http://205.235.6.29:8000/play/a0xo/index.m3u8?hls
+http://179.1.134.78:8000/play/a08z/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/YF0dppZ2/plimplim.png" group-title="Infantiles",Plim Plim TV [Opc.2]
+http://167.249.29.109:8000/play/a07j/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/YF0dppZ2/plimplim.png" group-title="Infantiles",Plim Plim TV [Opc.3]
+http://181.224.89.128:5180/play/a23k/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/WGk7MJ3.png" group-title="Infantiles",Canal infantil
-http://181.225.190.242:8000/play/a00j
+http://181.78.21.171:8000/play/a093/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/WGk7MJ3.png" group-title="Infantiles",Canal infantil [Opc.2]
+http://190.60.47.179:8000/play/a0eo/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/WGk7MJ3.png" group-title="Infantiles",Canal infantil [Opc.3]
+http://45.226.205.110:48000/play/a0a2/index.m3u8
+
 
 #EXTINF:-1 group-title="Infantiles" tvg-logo="https://1000logos.net/wp-content/uploads/2022/09/BabyFirstTV-Logo.png",BabyFirst SD
-http://181.78.61.202:8000/play/a02j
+http://209.14.119.203:8000/play/a06y/index.m3u8
 
 #EXTINF:-1 group-title="Infantiles" tvg-logo="https://1000logos.net/wp-content/uploads/2022/09/BabyFirstTV-Logo.png",BabyFirst SD [Opc.2]
 http://181.119.177.253:8000/play/a06c/index.m3u8
@@ -4920,19 +4939,19 @@ http://205.235.6.29:8000/play/a0yj/index.m3u8?hls
 http://181.119.177.253:8000/play/a01e/index.m3u8
 
 #EXTINF:-1 tvg-id="Cartoonito.sv" group-title="Infantiles" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",Cartoonito HD (Opc.2)
-http://190.61.101.11:7050/play/a08d/index.m3u8?hls
+http://38.211.119.31:50002/play/a0et/index.m3u8
 
 #EXTINF:-1 tvg-id="Cartoonito.sv" group-title="Infantiles" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",Cartoonito HD (Opc.3)
 http://177.53.153.21:8000/play/a15n/index.m3u8
 
-#EXTINF:-1 tvg-id="DisneyJr.pa" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Infantiles",Disney Jr SD (Opc.1)
+#EXTINF:-1 tvg-id="DisneyJr.pa" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Infantiles",Disney Jr SD
 http://181.224.255.210:8001/play/a0ny/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="DisneyJr.pa" group-title="Infantiles" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",Disney Jr SD (Opc.2)
 http://205.235.6.29:8000/play/a0zj/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="DisneyJr.pa" group-title="Infantiles" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",Disney Jr HD (Opc.3)
-http://181.225.190.242:8000/play/a01f
+http://38.236.104.231:51002/play/a016/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryKids.sv" tvg-logo="https://i.imgur.com/2JPtmZR.png" group-title="Infantiles",Discovery Kids HD
 http://186.148.184.22:8000/play/a0l3/index.m3u8
@@ -5050,9 +5069,6 @@ https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Infantiles",Moni TV HD
 https://183.giatvcdn.com/ssh101/ssh101/monitvhd/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ybud4dI.png" group-title="Infantiles", Chinola TV (Rep. Dominicana)
-https://tv.wracanal10.com:3300/live/chinolatvlive.m3u8
 
 #EXTINF:-1 tvg-logo="https://go.wintv.pe/cache/logos256/FMH_KIDS.png" group-title="Infantiles",FMH Kids
 http://38.3.176.165:15002/play/a03b/index.m3u8
