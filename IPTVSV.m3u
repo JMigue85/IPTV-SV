@@ -3442,7 +3442,7 @@ http://190.108.83.69:8000/play/a048/index.m3u8
 http://200.59.191.177:8000/play/a0pk/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="Cinemax.sv" group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/cZWoJWD.png",Cinemax SD [Opc.2]
-http://181.119.64.254:45000/play/a022/index.m3u8
+http://190.61.43.120:45000/play/a07b/index.m3u8
 
 #EXTINF:-1 tvg-id="Cinemax.sv" group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/cZWoJWD.png",Cinemax SD [Opc.3]
 http://190.108.83.69:8000/play/a06s/index.m3u8
@@ -3619,7 +3619,7 @@ http://45.5.117.57:8200/play/a0hq/index.m3u8
 http://45.166.93.156:9999/play/a0ju/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fmh.la/img/logo_farwest.png" group-title="Cine / Películas Premium",FMH FarWest
-http://201.186.41.99:8001/play/a06l/index.m3u8
+http://147.75.122.125:8000/play/a033/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fmh.la/img/logo_rewind.png" group-title="Cine / Películas Premium",FMH reWIND
 http://181.79.92.47:18000/play/a01n/index.m3u8
@@ -3631,7 +3631,7 @@ http://190.60.39.218:8000/play/a01z/index.m3u8
 http://190.60.39.219:8000/play/a01z/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fmh.la/img/logo_flashback.png" group-title="Cine / Películas Premium",FMH FlashBack
-http://201.186.41.99:8001/play/a06m/index.m3u8
+http://86.87.15.10:8006/play/a032/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://go.wintv.pe/cache/logos256/FMH_MOVIES.png" group-title="Cine / Películas Premium",FMH Movies
 http://45.186.254.75:8000/play/a07j/index.m3u8
@@ -3672,13 +3672,11 @@ http://181.79.92.47:18000/play/a00g/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Cine / Películas Premium",CA1
 http://200.60.124.25:8000/play/a0kp/index.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="Cine / Películas Premium",Bolliwood TV HD
-http://177.93.43.241:4567/play/bollywood
-
-#EXTINF:-1 tvg-logo="" group-title="Cine / Películas Premium",OSN TV Movies Holliwood HD
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ygywH3O.png" group-title="Cine / Películas Premium",OSN TV Movies Hollywood HD
 http://109.127.93.226:50107/play/a019
 
-
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/HWD_logo.svg/960px-HWD_logo.svg.png" group-title="Cine / Películas Premium",Hollywood TV HD PT
+http://144.64.90.239:8003/play/a00q/index.m3u8
 
 
 
