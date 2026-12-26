@@ -1429,7 +1429,7 @@ https://andromeda2.cd-latam.com:1936/Monitoreo_ClickTV/clicktv.stream/playlist.m
 https://redirector.dps.live/hls/pucontv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/eu8hDDc.png" group-title="Chile", Décima TV Chiloé HD (Ancud - Los Lagos)
-https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8
+https://redirector.dps.live/hls/decimatv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MOwLCwT.png" group-title="Chile", TV Quellón HD (Quellón - Los Lagos)
 https://pantera1-100gb-cl-movistar.dps.live/tvquellon/tvquellon.smil/playlist.m3u8
@@ -1617,11 +1617,10 @@ https://edge.enhdtv.com/litustv/index.m3u8
 http://181.232.188.21:8282/play/a05i/index.m3u8
 
 #EXTINF:-1 tvg-id="CineAr.ar" tvg-logo="https://i.imgur.com/Iozv4tT.png" group-title="Argentina",CineAR SD [Opc.2]
-http://200.50.155.180:8010/play/a0h12/index.m3u8
+http://181.115.239.66:8000/play/a02x/index.m3u8
 
 #EXTINF:-1 tvg-id="CineAr.ar" tvg-logo="https://i.imgur.com/Iozv4tT.png" group-title="Argentina",CineAR SD [Opc.3]
-http://190.7.19.197:9000/play/a04b/index.m3u8
-
+http://190.7.19.206:8098/play/a0m0/index.m3u8
 
 
 
