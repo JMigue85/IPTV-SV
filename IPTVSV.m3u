@@ -578,6 +578,10 @@ https://videoserver.tmcreativos.com:19360/gesfnvpamn/gesfnvpamn.m3u8
 #EXTINF:-1 tvg-logo="https://tse2.mm.bing.net/th/id/OIP.XrzODuIUQwnz3g-ippS2agHaHa?r=0&pid=Api" group-title="Costa Rica",CRTVCABLE
 http://201.234.124.235:8000/play/a0ld/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/m3xu6Ms.png" group-title="Costa Rica",TeleBrunca HD (Zona Sur)
+https://k4.usastreams.com/telebrunca/telebrunca/playlist.m3u8
+
+
 
 
 
@@ -2868,8 +2872,8 @@ http://186.148.175.138:8000/play/a097
 #EXTINF:-1 tvg-id="BitMe.ni" tvg-logo="https://i.imgur.com/79hrcx8.png" group-title="Anime",Bitme HD (México) [Opc.3]
 http://38.236.104.19:51002/play/a0fa/index.m3u8
 
-#EXTINF:-1 group-title="Anime" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png",Adult Swim SD (Opc.1)
-http://186.33.1.71:8000/play/a0g4/index.m3u8
+#EXTINF:-1 group-title="Anime" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png",Adult Swim SD
+http://147.75.122.125:8000/play/a018/index.m3u8
 
 #EXTINF:-1 group-title="Anime" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png",Adult Swim SD (Opc.2)
 http://152.231.29.139:8000/play/a0ho/index.m3u8
@@ -3044,6 +3048,9 @@ https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981672636/d7b724f5088f_480_270.jpeg" group-title="Cine / Películas",+ Movie Accion
 https://live-evg13.tv360.bitel.com.pe/bitel/+movieaccion/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/05/26/23/177981261781/1666ae69c89b_480_270.png" group-title="Cine / Películas",Fillka TV
+https://live-evg5.tv360.bitel.com.pe/bitel/fillka/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/N09XXSpN/1125-294x165-FFFFFF.png" group-title="Cine / Películas", FMTV Mundo (Cadena Internacional)
 https://s2.tvdatta.com:3307/live/fmtvmatrizlive.m3u8
@@ -3736,6 +3743,9 @@ http://190.120.26.242:8000/play/a07z/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo USA [Opc.4]
 http://167.249.23.67:8000/play/a04l/index.m3u8
 
+#EXTINF:-1 group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo USA [Opc.5]
+http://181.119.233.211:8000/play/a032
+
 #EXTINF:-1 group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo Miami
 http://190.83.119.141:8000/play/a06i/index.m3u8
 
@@ -3750,6 +3760,12 @@ http://45.5.118.136:8888/play/a015/index.m3u8
 
 #EXTINF:-1 group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo Miami [Opc.5]
 http://168.228.44.241:9997/play/a07c/index.m3u8
+
+#EXTINF:-1 group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo Miami [Opc.6]
+http://45.192.3.47:8000/play/a0hp/index.m3u8
+
+
+
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Entretenimiento Premium",Telemundo Acción
 https://xumo-drct-ch835-ekq0p.fast.nbcuni.com/live/master.m3u8
