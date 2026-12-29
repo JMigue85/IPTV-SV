@@ -1,6 +1,6 @@
 # 📡 Reporte de estado de canales
 
-**Última verificación:** 2026-12-29 01:28:51 UTC
+**Última verificación:** 2026-12-29 14:28:23 UTC
 
 > ⚠️ **Nota importante:** este reporte se genera automáticamente desde servidores de GitHub Actions (ubicados en EE.UU./Europa). Un canal puede aparecer como caído sin estarlo realmente para el usuario final, por:
 >
@@ -15,21 +15,23 @@
 
 | Total canales | ✅ OK | ❌ Caídos/Error |
 |---|---|---|
-| 2359 | 2154 | 205 |
+| 2362 | 1953 | 409 |
 
 ## ../IPTVSV.m3u
 
-**Total:** 2047 &nbsp;|&nbsp; **OK:** 1844 &nbsp;|&nbsp; **Caídos:** 203
+**Total:** 2050 &nbsp;|&nbsp; **OK:** 1842 &nbsp;|&nbsp; **Caídos:** 208
 
 <details>
-<summary><strong>Anime</strong> (4 caídos)</summary>
+<summary><strong>Anime</strong> (6 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
 | Yu-Gi-Oh! (Latino)\[Twitch\] | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html' (no es video)) |
-| Adult Swim SD (Opc.1) | 🔴 HTTP 404 |
 | Shinchan (España)\[Twitch\] | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html' (no es video)) |
 | Yu-Gi-Oh! (España)\[Twitch\] | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html' (no es video)) |
+| Delmi | 🔴 TIMEOUT (no respondió a tiempo) |
+| Macross TV | 🔴 TIMEOUT (no respondió a tiempo) |
+| Delmi TV | 🔴 HTTP 502 |
 
 </details>
 
@@ -41,27 +43,24 @@
 | America TV \[YouTube\] | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | Telefe Rosario HD \[Dailymotion\] (Argentina) \[Geo-Blocked\] | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | Telefe Salta HD \[Kick\] \[No 24/7\] (Argentina) | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
-| Canal 7 Neuquén (Neuquén)\[Geo-Blocked\] | 🟡 *(posible falso positivo)* HTTP 403 |
-| Telefe HD \[Geo-Blocked\] | 🟡 *(posible falso positivo)* HTTP 403 |
 | Tele Posadas \[No 24/7\] \[Twitch\] | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html' (no es video)) |
-| Ciudad Magazine SD (Buenos Aires) \[No 24/7\] | 🔴 HTTP 404 |
+| Telefe HD \[Geo-Blocked\] | 🟡 *(posible falso positivo)* HTTP 403 |
 | Canal 9 Tele Vida Mendoza HD \[Geo-Blocked\] | 🟡 *(posible falso positivo)* HTTP 403 |
 | Canal 3 Rio Turbio \[Kick\] | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
+| Canal 21 Posadas (Misiones) | 🔴 HTTP 404 |
 | Canal 9 Tele Vida Mendoza SD \[Geo-Blocked\] | 🟡 *(posible falso positivo)* HTTP 403 |
 | Canal 9 Chabas \[Kick\] | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | Tele Posadas \[No 24/7\] \[Kick\] | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
+| Tele Posadas \[No 24/7\] | 🔴 HTTP 404 |
 
 </details>
 
 <details>
-<summary><strong>Bolivia</strong> (9 caídos)</summary>
+<summary><strong>Bolivia</strong> (6 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
-| UMSA TVU (La Paz) \[No 24/7\] | 🔴 HTTP 404 |
-| Unitel LPZ \[Geo-Blocked\] | 🟡 *(posible falso positivo)* HTTP 403 |
 | Unifranz \[No 24/7\] | 🔴 HTTP 404 |
-| Unitel CBBA \[Geo-Blocked\] | 🟡 *(posible falso positivo)* HTTP 403 |
 | Red Uno HD SCZ \[Dailymotion\] | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | Red Uno HD LPZ \[Dailymotion\] | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | Red Uno HD CBBA \[Dailymotion\] | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
@@ -81,34 +80,33 @@
 </details>
 
 <details>
-<summary><strong>Cine / Películas</strong> (8 caídos)</summary>
+<summary><strong>Cine / Películas</strong> (13 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
 | Cine en Español | 🟡 *(posible falso positivo)* HTTP 403 |
 | Suspenso (YouTube) | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | Todo Cine | 🟡 *(posible falso positivo)* HTTP 403 |
-| Cine Feel Good – Verdi TV (ES) \[Geo-Blocked\] | 🟡 *(posible falso positivo)* HTTP 403 |
 | ACCIÓN SIN PARAR (YouTube) | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | Cine de Horror | 🟡 *(posible falso positivo)* HTTP 403 |
+| Cine Feel Good – Verdi TV (ES) \[Geo-Blocked\] | 🟡 *(posible falso positivo)* HTTP 403 |
 | Adrenalina Pura TV Latam (Youtube) | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
-| Fabian Vision \[No 24/7\] | 🔴 HTTP 404 |
+| Planeta de Cine (ES) | 🔴 HTTP 429 |
+| Cine Feel Good – Verdi TV (ES) \[Opc.2\] | 🔴 HTTP 429 |
+| Grjngo - Películas Del Oeste | 🔴 HTTP 429 |
+| Cine Western | 🔴 HTTP 429 |
+| Action Movie Channel (SUB) | 🔴 HTTP 429 |
+| PRITV \[No 24/7\] | 🔴 HTTP 404 |
 
 </details>
 
 <details>
-<summary><strong>Cine / Películas Premium</strong> (8 caídos)</summary>
+<summary><strong>Cine / Películas Premium</strong> (2 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
-| FMH FlashBack | 🔴 HTTP 404 |
-| FMH reWIND \[Opc.2\] | 🔴 TIMEOUT (no respondió a tiempo) |
-| Universal TV SD | 🔴 HTTP 404 |
-| HBO2 HD \[Opc.3\] | 🔴 HTTP 404 |
-| HBO Plus SD (Opc.3) | 🔴 HTTP 404 |
 | HBO XTREME HD \[Opc.3\] | 🔴 HTTP 404 |
-| Golden SD (Opc.3) | 🔴 HTTP 404 |
-| Multipremier SD \[Opc.3\] | 🔴 HTTP 404 |
+| FMH FlashBack \[Opc.2\] | 🔴 HTTP 404 |
 
 </details>
 
@@ -124,6 +122,15 @@
 </details>
 
 <details>
+<summary><strong>DSports</strong> (1 caídos)</summary>
+
+| Canal | Motivo |
+|---|---|
+| DSports 2 | 🔴 HTTP 404 |
+
+</details>
+
+<details>
 <summary><strong>Deportes</strong> (9 caídos)</summary>
 
 | Canal | Motivo |
@@ -133,92 +140,81 @@
 | PowerNation (Internacional) | 🟡 *(posible falso positivo)* HTTP 403 |
 | TyC Sports | 🔴 HTTP 404 |
 | DAZN 1 HD \[Opc.2\] | 🟡 *(posible falso positivo)* HTTP 401 |
+| Motorvision TV (Internacional) | 🔴 HTTP 503 |
 | Women's Sports Network (EE.UU.) \[EN\] | 🟡 *(posible falso positivo)* HTTP 403 |
 | DAZN 3 HD | 🟡 *(posible falso positivo)* HTTP 401 |
-| Motorvision TV (Internacional) | 🔴 HTTP 503 |
 | DAZN F1 \[Opc.2\] | 🟡 *(posible falso positivo)* HTTP 401 |
 
 </details>
 
 <details>
-<summary><strong>Documentales y Cultura</strong> (1 caídos)</summary>
+<summary><strong>Doramas / Asia</strong> (3 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
-| History Channel SD \[Opc.2\] | 🔴 TIMEOUT (no respondió a tiempo) |
+| K-POP by CJ ENM | 🔴 HTTP 429 |
+| NEW K-MOVIES (SUB) | 🔴 HTTP 429 |
+| K-Drama+ | 🔴 HTTP 429 |
 
 </details>
 
 <details>
-<summary><strong>Ecuador</strong> (3 caídos)</summary>
+<summary><strong>Ecuador</strong> (1 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
-| Vos y TV | 🔴 HTTP 404 |
-| Curiquingue TV HD \[No 24/7\] (Pichincha) | 🔴 HTTP 500 |
-| TC Television SD | 🔴 TIMEOUT (no respondió a tiempo) |
+| TC Television SD \[Opc.2\] | 🔴 HTTP 404 |
 
 </details>
 
 <details>
-<summary><strong>El Salvador</strong> (4 caídos)</summary>
+<summary><strong>El Salvador</strong> (3 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
 | TVC Network HD \[No 24/7\] | 🔴 HTTP 404 |
-| Canal TRV \[No 24/7\] | 🔴 HTTP 404 |
 | WOW TV HD | 🔴 HTTP 404 (con SSL inválido) |
 | Sol TV \[No 24/7\] \[Opc.3\] | 🔴 TIMEOUT (no respondió a tiempo) |
 
 </details>
 
 <details>
-<summary><strong>El Salvador - TCS</strong> (1 caídos)</summary>
-
-| Canal | Motivo |
-|---|---|
-| Canal 4 TCS HD \[Opc.2\] | 🔴 HTTP 404 |
-
-</details>
-
-<details>
-<summary><strong>Entretenimiento / Cine / Series</strong> (13 caídos)</summary>
+<summary><strong>Entretenimiento / Cine / Series</strong> (15 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
 | Narcos, Sicarios y Acción (YouTube) | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
+| Enchufe TV (Youtube) | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | MiTVpy (Paraguay) | 🔴 HTTP 404 |
 | Canal 5 Del Pueblo (Alcorta / Santa Fe / Argentina) | 🔴 HTTP 404 |
-| Enchufe TV (Youtube) | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | La Cascara TV (Youtube) | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
+| Max Channel \[No 24/7\] | 🔴 HTTP 404 |
 | Telemar (Ecuador - Esmeraldas) | 🔴 HTTP 404 |
 | Crimen e Investigación - Documentales en Español (Youtube) | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
-| Apanines TV | 🔴 HTTP 404 |
+| Planeta Radio TV \[No 24/7\](Ecuador - Guayas) | 🔴 HTTP 404 |
 | Casa Grande TV | 🔴 HTTP 404 |
 | TAK TV | 🔴 HTTP 404 |
-| Max Channel \[No 24/7\] | 🔴 HTTP 404 |
+| UPEA TV \[No 24/7\](El Alto) | 🔴 TIMEOUT (no respondió a tiempo) |
 | Power Vision TV \[No 24/7\] | 🔴 HTTP 404 |
+| Planeta Radio TV \[No 24/7\](Ecuador - Guayas)\[Opc.2\] | 🔴 HTTP 404 |
 | ContacTV \[no 24/7\] | 🔴 HTTP 404 |
 
 </details>
 
 <details>
-<summary><strong>Entretenimiento Premium</strong> (7 caídos)</summary>
+<summary><strong>Entretenimiento Premium</strong> (4 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
-| Telemundo Miami \[Opc.5\] | 🔴 HTTP 404 |
-| Azteca UNO SD  \[Opc.2\] | 🔴 TIMEOUT (no respondió a tiempo) |
-| Nueve | 🔴 TIMEOUT (no respondió a tiempo) |
-| Nueve \[Opc.2\] | 🔴 TIMEOUT (no respondió a tiempo) |
 | Caracol Internacional SD \[Opc.2\] | 🔴 HTTP 404 |
 | Europa Europa HD | 🔴 HTTP 404 |
+| Azteca UNO SD  \[Opc.2\] | 🔴 TIMEOUT (no respondió a tiempo) |
 | Lifetime SD \[Opc.2\] | 🔴 HTTP 404 |
 
 </details>
 
 <details>
-<summary><strong>España</strong> (16 caídos)</summary>
+<summary><strong>España</strong> (15 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
@@ -229,15 +225,23 @@
 | Castilla-La Mancha Media | 🔴 HTTP 404 |
 | TeleToledo | 🔴 HTTP 400 |
 | Canal 33 Madrid | 🔴 HTTP 404 |
-| Imás TV \[No 24/7\] | 🔴 HTTP 404 |
 | Hamaika TV (País Vasco) | 🔴 HTTP 404 |
 | Popular TV Melilla \[No 24/7\](Melilla) | 🔴 HTTP 404 |
-| +tdp | 🔴 HTTP 404 |
 | ETB Eventos 2 \[Geo-Blocked\] (País Vasco) | 🟡 *(posible falso positivo)* HTTP 451 |
+| +tdp | 🔴 HTTP 404 |
 | 33TV (C. Valenciana) | 🔴 TIMEOUT (no respondió a tiempo) |
 | San Fermín (RTVE)\[Geo-blocked\] | 🟡 *(posible falso positivo)* HTTP 404 |
 | Onda Cádiz | 🔴 TIMEOUT (no respondió a tiempo) |
 | En Play (RTVE)\[Geo-blocked\] | 🟡 *(posible falso positivo)* HTTP 404 |
+
+</details>
+
+<details>
+<summary><strong>FOX</strong> (1 caídos)</summary>
+
+| Canal | Motivo |
+|---|---|
+| FOX GUA \[Opc.2\] | 🔴 HTTP 404 |
 
 </details>
 
@@ -281,32 +285,40 @@
 </details>
 
 <details>
-<summary><strong>Infantiles</strong> (8 caídos)</summary>
+<summary><strong>Infantiles</strong> (17 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
 | Baby TV(Opc.2) | 🟡 *(posible falso positivo)* HTTP 403 |
 | Disney Channel HD (Opc.3) | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
+| Las 3 Mellizas (ES) | 🔴 HTTP 429 |
 | Disney Jr SD (Opc.2) | 🟡 *(posible falso positivo)* HTTP 403 |
-| Canal infantil \[Opc.3\] | 🔴 TIMEOUT (no respondió a tiempo) |
 | Dreamswork HD | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
+| Cry Babies (ES) | 🔴 HTTP 429 |
 | Disney Channel HD (Opc.1) | 🟡 *(posible falso positivo)* HTTP 403 |
+| Pocoyó (ES) | 🔴 HTTP 429 |
+| Rabbids: La invasión (ES) | 🔴 HTTP 429 |
 | Logos TV Kids (Latam) | 🔴 HTTP 404 |
+| Pitufo TV (ES) | 🔴 HTTP 429 |
+| SuperToons TV (ES) | 🔴 HTTP 429 |
+| La Abeja Maya (ES) | 🔴 HTTP 429 |
+| Caillou (ES) | 🔴 HTTP 429 |
+| Canal LMS | 🔴 HTTP 404 |
+| Magic Kids \[No 24/7\] | 🔴 HTTP 404 |
 | Retrotoons | 🔴 HTTP 404 |
 
 </details>
 
 <details>
-<summary><strong>Informativos</strong> (7 caídos)</summary>
+<summary><strong>Informativos</strong> (6 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
 | N+ Foro (Televisa) (Nacional) | 🟡 *(posible falso positivo)* HTTP 403 |
 | N+ Monterrey (Nuevo León) | 🟡 *(posible falso positivo)* HTTP 403 |
+| Canal 2000 La Solana HD (Ciudad Real - Castilla-La Mancha) | 🟡 *(posible falso positivo)* HTTP 403 |
 | N+ Guadalajara (Jalisco) | 🟡 *(posible falso positivo)* HTTP 403 |
 | TVPE Noticias (Perú) | 🟡 *(posible falso positivo)* HTTP 403 (con SSL inválido) |
-| UMSA TVU LP (La Paz) | 🔴 HTTP 404 |
-| Canal 2000 La Solana HD (Ciudad Real - Castilla-La Mancha) | 🟡 *(posible falso positivo)* HTTP 403 |
 | RTU \[No 24/7\] (Quito - Ecuador) | 🟡 *(posible falso positivo)* HTTP 403 |
 
 </details>
@@ -322,7 +334,7 @@
 </details>
 
 <details>
-<summary><strong>México</strong> (9 caídos)</summary>
+<summary><strong>México</strong> (8 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
@@ -330,33 +342,34 @@
 | Azteca 7 HD  (México)\[Opc. 2\] | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
 | Las Estrellas HD (Nacional)\[v1\] | 🟡 *(posible falso positivo)* HTTP 403 |
 | Las Estrellas HD (Nacional)\[v1\](Opc.2) | 🟡 *(posible falso positivo)* HTTP 403 |
-| SQCS Canal 4 SD (Quintana Roo) | 🔴 HTTP 404 |
 | Multimedios Canal 6 HD (CDMX) | 🟡 *(posible falso positivo)* HTTP 403 |
+| SQCS Canal 4 SD (Quintana Roo) | 🔴 HTTP 404 |
 | Las Estrellas HD (Nacional)\[V2\](Opc.2) | 🟡 *(posible falso positivo)* HTTP 403 |
-| Canal 5 SD (Nacional)\[Opc.5\] | 🔴 TIMEOUT (no respondió a tiempo) |
 | Super Canal 12 HD (Tamaulipas) | 🔴 TIMEOUT (no respondió a tiempo) |
 
 </details>
 
 <details>
-<summary><strong>Música</strong> (9 caídos)</summary>
+<summary><strong>Música</strong> (11 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
-| Vorterix (Mendoza) | 🔴 HTTP 404 |
 | XITE HITS TV | 🟡 *(posible falso positivo)* HTTP 403 |
 | Teleritmo (México) | 🟡 *(posible falso positivo)* HTTP 403 |
+| Latina TV | 🔴 HTTP 404 |
 | Antena Music (Chile) | 🔴 HTTP 404 |
 | VClassic TV (Chile) | 🔴 HTTP 404 |
+| Vorterix (Mendoza) | 🔴 HTTP 404 |
 | AE Radio TV (Chile) | 🔴 HTTP 404 |
 | Latinos TV \[No 24/7\] | 🟡 *(posible falso positivo)* HTTP 403 |
 | Planeta TV \[No 24/7\](Chile) | 🔴 HTTP 404 |
+| Cool Summer Channel (España) | 🔴 HTTP 429 |
 | Gex TV \[No 24/7\](Costa Rica) | 🔴 HTTP 404 |
 
 </details>
 
 <details>
-<summary><strong>Paraguay</strong> (12 caídos)</summary>
+<summary><strong>Paraguay</strong> (10 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
@@ -364,23 +377,22 @@
 | Nanduti HD | 🟡 *(posible falso positivo)* HTTP 403 |
 | Cáritas TV HD | 🔴 HTTP 404 |
 | Latele HD | 🔴 HTTP 404 |
-| Monumental TV HD | 🔴 HTTP 404 |
 | Red Informativa | 🔴 HTTP 404 |
+| NPY HD \[Geo-Blocked\] | 🟡 *(posible falso positivo)* HTTP 404 |
+| Productiva TV HD \[ No 24/7\] | 🔴 HTTP 404 |
 | Canal 8 Vision TV \[No 24/7\] | 🔴 HTTP 404 |
 | MiTV \[No 24/7\] | 🔴 HTTP 404 |
-| NPY HD \[Geo-Blocked\] | 🟡 *(posible falso positivo)* HTTP 404 |
 | En Lengua de Senas TV HD \[No 24/7\] | 🔴 HTTP 404 |
-| AGR FM TV | 🔴 HTTP 404 |
-| Oasis TV HD \[No 24/7\] | 🔴 HTTP 404 |
 
 </details>
 
 <details>
-<summary><strong>Perú</strong> (5 caídos)</summary>
+<summary><strong>Perú</strong> (6 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
 | USMPTV HD (Lima / Nacional) | 🔴 ERROR DE CONEXIÓN (servidor caído / DNS / rechazado) |
+| Mega TV Jaén HD \[No 24/7\] (Cajamarca) | 🟡 *(posible falso positivo)* HTTP 403 |
 | América Televisión HD | 🟡 *(posible falso positivo)* HTTP 403 |
 | Onda Digital 3 HD \[No 24/7\](Lima / Nacional) | 🔴 HTTP 404 |
 | Televisión Tarapoto HD \[No 24/7\] (San Martín) | 🟡 *(posible falso positivo)* HTTP 403 |
@@ -405,9 +417,9 @@
 | Canal | Motivo |
 |---|---|
 | CDN Deportes HD \[Dailymotion\] | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
-| Cibaena TV SD | 🔴 HTTP 404 |
-| Canal 14 Telenord HD \[No 24/7\] | 🔴 HTTP 404 |
+| Telemicro 5 HD | 🔴 HTTP 503 |
 | Canal Digital 18 SD | 🔴 HTTP 404 |
+| Canal 14 Telenord HD \[No 24/7\] | 🔴 HTTP 404 |
 | Telemedios 8 HD \[Dailymotion\] | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | Color Vision 9 HD \[Dailymotion\] | 🟡 *(plataforma de video, requiere yt-dlp)* CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 | Jarabacoa TV HD | 🔴 TIMEOUT (no respondió a tiempo) |
@@ -444,14 +456,14 @@
 
 | Canal | Motivo |
 |---|---|
-| CANAL 86 (TELEVISION CHICHICASTECA) | 🔴 HTTP 404 |
+| CANAL 75 (TELEVISION CHICHICASTECA) | 🔴 HTTP 404 |
 | CANAL 31 (TELEVISION CHICHICASTECA) | 🔴 HTTP 404 |
-| CANAL 8 (TELEVISION CHICHICASTECA) | 🔴 HTTP 404 |
 | CANAL 56 (TELEVISION CHICHICASTECA) | 🔴 HTTP 404 |
 | CANAL 57 (TELEVISION CHICHICASTECA) | 🔴 HTTP 404 |
-| CANAL 10 (TELEVISION CHICHICASTECA) | 🔴 HTTP 404 |
-| CANAL 75 (TELEVISION CHICHICASTECA) | 🔴 HTTP 404 |
+| CANAL 8 (TELEVISION CHICHICASTECA) | 🔴 HTTP 404 |
+| CANAL 86 (TELEVISION CHICHICASTECA) | 🔴 HTTP 404 |
 | CANAL 87 (TELEVISION CHICHICASTECA) | 🔴 HTTP 404 |
+| CANAL 10 (TELEVISION CHICHICASTECA) | 🔴 HTTP 404 |
 
 </details>
 
@@ -460,48 +472,248 @@
 
 | Canal | Motivo |
 |---|---|
-| TVES \[No 24/7\] | 🟡 *(posible falso positivo)* HTTP 403 |
-| Aguacate TV | 🔴 HTTP 404 |
+| Canal Grande Television \[No 24/7\]\[Opc.2\] | 🔴 HTTP 404 |
 | Audas TV | 🔴 HTTP 404 |
-| Promar | 🔴 HTTP 404 |
 | Canal 21 Tachira | 🟡 *(posible falso positivo)* HTTP 403 |
+| Canal Grande Television \[No 24/7\] | 🔴 HTTP 404 |
 | TeleVen TV \[Geo-Blocked\] | 🟡 *(posible falso positivo)* HTTP 403 |
+| Aguacate TV | 🔴 HTTP 404 |
 | TV Oasis | 🔴 TIMEOUT (no respondió a tiempo) |
 
 </details>
 
 <details>
-<summary><strong>Win Sports</strong> (2 caídos)</summary>
+<summary><strong>Win Sports</strong> (3 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
 | Win+ HD | 🔴 HTTP 404 |
+| Win Sports HD \[Opc.3\] | 🔴 HTTP 404 |
 | Win Sports HD | 🔴 CONTENIDO INVÁLIDO (responde 200 pero Content-Type es 'text/html; charset=utf-8' (no es video)) |
 
 </details>
 
 ## ../PlutoTV.ES.m3u
 
-**Total:** 129 &nbsp;|&nbsp; **OK:** 128 &nbsp;|&nbsp; **Caídos:** 1
+**Total:** 129 &nbsp;|&nbsp; **OK:** 49 &nbsp;|&nbsp; **Caídos:** 80
 
 <details>
-<summary><strong>Sin categoría</strong> (1 caídos)</summary>
+<summary><strong>Sin categoría</strong> (80 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
-| Pluto TV Comedias Románticas | 🔴 HTTP 404 |
+| Melrose Place | 🔴 HTTP 429 |
+| Merlí | 🔴 HTTP 429 |
+| Metal Rocks (720p) | 🔴 HTTP 429 |
+| MODUS Super Series Darts | 🔴 HTTP 429 |
+| Monster High | 🔴 HTTP 429 |
+| MTV Catfish TV Show (720p) | 🔴 HTTP 429 |
+| MTV Dating (720p) | 🔴 HTTP 429 |
+| MTV Embarazada a los 16 | 🔴 HTTP 429 |
+| MTV Teen Mom (720p) | 🔴 HTTP 429 |
+| MTV Vergüenza ajena (720p) | 🔴 HTTP 429 |
+| Nature Time (720p) | 🔴 HTTP 429 |
+| One Piece | 🔴 HTTP 429 |
+| Paramount Network de Pluto TV | 🔴 HTTP 429 |
+| Pluto TV Animales | 🔴 HTTP 429 |
+| Pluto TV Anime | 🔴 HTTP 429 |
+| Pluto TV Catástrofes | 🔴 HTTP 429 |
+| Pluto TV Cine Acción | 🔴 HTTP 429 |
+| Pluto TV Cine Romántico | 🔴 HTTP 429 |
+| Pluto TV Cocina | 🔴 HTTP 429 |
+| Pluto TV Comedia made in Spain | 🔴 HTTP 429 |
+| Pluto TV Comedias Románticas | 🔴 HTTP 429 |
+| Pluto TV Diseño | 🔴 HTTP 429 |
+| Pluto TV Gasolina | 🔴 HTTP 429 |
+| Pluto TV Gore & Slasher | 🔴 HTTP 429 |
+| Pluto TV Historia (720p) | 🔴 HTTP 429 |
+| Pluto TV Horror | 🔴 HTTP 429 |
+| Pluto TV Impacto | 🔴 HTTP 429 |
+| Pluto TV Paranormal | 🔴 HTTP 429 |
+| Pluto TV Psycho | 🔴 HTTP 429 |
+| Pluto TV Sci-Fi | 🔴 HTTP 429 |
+| Pluto TV Series criminales | 🔴 HTTP 429 |
+| Pluto TV Series Sci-Fi | 🔴 HTTP 429 |
+| Pluto TV Snooker 900 (720p) | 🔴 HTTP 429 |
+| Pluto TV Teen (720p) | 🔴 HTTP 429 |
+| Pluto TV Telenovelas Clásicas | 🔴 HTTP 429 |
+| Pluto TV Western | 🔴 HTTP 429 |
+| Pluto TV Zombies | 🔴 HTTP 429 |
+| Rally TV (720p) | 🔴 HTTP 429 |
+| Realmadrid TV (720p) | 🔴 HTTP 429 |
+| Rookie Blue | 🔴 HTTP 429 |
+| Rugrats | 🔴 HTTP 429 |
+| South Park | 🔴 HTTP 429 |
+| South Park Versión Original | 🔴 HTTP 429 |
+| Space Live | 🔴 HTTP 429 |
+| TOP BARÇA | 🔴 HTTP 429 |
+| Unidad de investigación | 🔴 HTTP 429 |
+| Vaya semanita | 🔴 HTTP 429 |
+| Winx Club | 🔴 HTTP 429 |
+| En el punto de mira | 🔴 HTTP 429 |
+| Érase una vez... | 🔴 HTTP 429 |
+| Euronews Spanish (720p) | 🔴 HTTP 429 |
+| FailArmy (720p) | 🔴 HTTP 429 |
+| FIFA+ (720p) | 🔴 HTTP 429 |
+| Ice Pilots | 🔴 HTTP 429 |
+| Inazuma Eleven | 🔴 HTTP 429 |
+| La fiebre del Jade | 🔴 HTTP 429 |
+| Las Tortugas Ninja (720p) | 🔴 HTTP 429 |
+| Léo Mattéï: Brigada de protección | 🔴 HTTP 429 |
+| Los archivos del FBI | 🔴 HTTP 429 |
+| Los Asesinatos de Midsomer | 🔴 HTTP 429 |
+| Los caballeros del Zodiaco | 🔴 HTTP 429 |
+| Alice Nevers | 🔴 HTTP 429 |
+| America's Next Top Model | 🔴 HTTP 429 |
+| Ana y los 7 | 🔴 HTTP 429 |
+| Archivos Forenses | 🔴 HTTP 429 |
+| Barbie & Friends | 🔴 HTTP 429 |
+| BBC Series | 🔴 HTTP 429 |
+| Bob Esponja (720p) | 🔴 HTTP 429 |
+| Call the Midwife | 🔴 HTTP 429 |
+| Cazasubastas | 🔴 HTTP 429 |
+| CBS News 24/7 (720p) | 🔴 HTTP 429 |
+| Curro Jiménez | 🔴 HTTP 429 |
+| Detective Conan | 🔴 HTTP 429 |
+| Dragon Ball | 🔴 HTTP 429 |
+| Dragon Ball Z | 🔴 HTTP 429 |
+| El Comisario | 🔴 HTTP 429 |
+| El Detective Endeavour | 🔴 HTTP 429 |
+| El encantador de perros | 🔴 HTTP 429 |
+| El Mueble (720p) | 🔴 HTTP 429 |
+| El Reino Infantil | 🔴 HTTP 429 |
 
 </details>
 
 ## ../PlutoTV.MX.m3u
 
-**Total:** 183 &nbsp;|&nbsp; **OK:** 182 &nbsp;|&nbsp; **Caídos:** 1
+**Total:** 183 &nbsp;|&nbsp; **OK:** 62 &nbsp;|&nbsp; **Caídos:** 121
 
 <details>
-<summary><strong>Sin categoría</strong> (1 caídos)</summary>
+<summary><strong>Sin categoría</strong> (121 caídos)</summary>
 
 | Canal | Motivo |
 |---|---|
-| Motorvision TV | 🔴 HTTP 404 |
+| JoJo’s Bizarre Adventure | 🔴 HTTP 429 |
+| Kenan y Kel | 🔴 HTTP 429 |
+| La Familia del Barrio | 🔴 HTTP 429 |
+| La Selección | 🔴 HTTP 429 |
+| Las Tortugas Ninja (720p) | 🔴 HTTP 429 |
+| Los archivos del FBI | 🔴 HTTP 429 |
+| Los Asesinatos de Midsomer | 🔴 HTTP 429 |
+| Los Padrinos Mágicos | 🔴 HTTP 429 |
+| Los Pitufos | 🔴 HTTP 429 |
+| MacGyver | 🔴 HTTP 429 |
+| Mi Coche Clásico | 🔴 HTTP 429 |
+| Milenio Televisión (720p) | 🔴 HTTP 429 |
+| Minuto Para Ganar | 🔴 HTTP 429 |
+| Misterios Medicos | 🔴 HTTP 429 |
+| Misterios sin Resolver | 🔴 HTTP 429 |
+| Monstruos de Rio (720p) | 🔴 HTTP 429 |
+| Motorvision TV | 🔴 HTTP 429 |
+| Mr. Bean Animated | 🔴 HTTP 429 |
+| MTV Biggest Pop (1080p) | 🔴 HTTP 429 |
+| MTV Reality (720p) | 🔴 HTTP 429 |
+| MTV Ridiculousness (720p) | 🔴 HTTP 429 |
+| MTV Rocks | 🔴 HTTP 429 |
+| MTV Rupaul's Drag Race Untucked | 🔴 HTTP 429 |
+| MTV Teen Mom (720p) | 🔴 HTTP 429 |
+| Naruto | 🔴 HTTP 429 |
+| Naruto Shippuden | 🔴 HTTP 429 |
+| NatureTime (684p) | 🔴 HTTP 429 |
+| Nickelodeon Teen (720p) | 🔴 HTTP 429 |
+| Nickelodeon Toons (720p) | 🔴 HTTP 429 |
+| Números | 🔴 HTTP 429 |
+| Obsesión por los Autos | 🔴 HTTP 429 |
+| One Piece | 🔴 HTTP 429 |
+| Paisajes por Stingray | 🔴 HTTP 429 |
+| PFL MMA (720p) | 🔴 HTTP 429 |
+| Plato del Dia by elGourmet (720p) | 🔴 HTTP 429 |
+| Pluto TV Anime | 🔴 HTTP 429 |
+| Pluto TV Cine Acción | 🔴 HTTP 429 |
+| Pluto TV Cine Clásico | 🔴 HTTP 429 |
+| Pluto TV Cine Comedia | 🔴 HTTP 429 |
+| Pluto TV Cine Crimen | 🔴 HTTP 429 |
+| Pluto TV Cine Drama | 🔴 HTTP 429 |
+| Pluto TV Cine Estelar | 🔴 HTTP 429 |
+| Pluto TV Cine Familia | 🔴 HTTP 429 |
+| Pluto TV Competencias | 🔴 HTTP 429 |
+| Pluto TV Deportes | 🔴 HTTP 429 |
+| Pluto TV Documentales | 🔴 HTTP 429 |
+| Pluto TV Dramas Coreanos | 🔴 HTTP 429 |
+| Pluto TV E-Sports | 🔴 HTTP 429 |
+| Pluto TV Estilo de Vida | 🔴 HTTP 429 |
+| Pluto TV Historia | 🔴 HTTP 429 |
+| Pluto TV Junior | 🔴 HTTP 429 |
+| Pluto TV Kids | 🔴 HTTP 429 |
+| Pluto TV Misterios | 🔴 HTTP 429 |
+| Pluto TV MTV Classic (720p) | 🔴 HTTP 429 |
+| Pluto TV Naturaleza | 🔴 HTTP 429 |
+| Pluto TV Novelas de Venezuela | 🔴 HTTP 429 |
+| Pluto TV Peleas | 🔴 HTTP 429 |
+| Pluto TV Reality | 🔴 HTTP 429 |
+| Pluto TV Sci-Fi | 🔴 HTTP 429 |
+| Pluto TV Series | 🔴 HTTP 429 |
+| Pluto TV Series de Acción | 🔴 HTTP 429 |
+| Pluto TV Series de Comedia | 🔴 HTTP 429 |
+| Pluto TV Series de Sci-Fi | 🔴 HTTP 429 |
+| Pluto TV Series Latinas | 🔴 HTTP 429 |
+| Pluto TV Series Retro | 🔴 HTTP 429 |
+| Pluto TV Star Trek | 🔴 HTTP 429 |
+| Pluto TV Velocidad | 🔴 HTTP 429 |
+| Pluto TV Vida Real | 🔴 HTTP 429 |
+| RCN Noticias (720p) | 🔴 HTTP 429 |
+| Red Bull TV ES (720p) | 🔴 HTTP 429 |
+| Rookie Blue: Policías Novatos | 🔴 HTTP 429 |
+| Rugrats | 🔴 HTTP 429 |
+| Runtime (720p) | 🔴 HTTP 429 |
+| Shockwave (720p) | 🔴 HTTP 429 |
+| Sin Tetas No Hay Paraíso | 🔴 HTTP 429 |
+| Smithsonian Channel Pluto TV | 🔴 HTTP 429 |
+| Sony One Competencias | 🔴 HTTP 429 |
+| Sony One Shark Tank México (720p) | 🔴 HTTP 429 |
+| South Park: Colección Cartman | 🔴 HTTP 429 |
+| Tastemade Viajes (720p) | 🔴 HTTP 429 |
+| TeleFórmula | 🔴 HTTP 429 |
+| The New Detectives | 🔴 HTTP 429 |
+| The Pet Collective (720p) | 🔴 HTTP 429 |
+| The Walking Dead by AMC | 🔴 HTTP 429 |
+| TikTok Radio en Español (720p) | 🔴 HTTP 429 |
+| Tokusato | 🔴 HTTP 429 |
+| Top Barça (720p) | 🔴 HTTP 429 |
+| UFC (720p) | 🔴 HTTP 429 |
+| FailArmy (720p) | 🔴 HTTP 429 |
+| FIFA+ | 🔴 HTTP 429 |
+| Hechiceras | 🔴 HTTP 429 |
+| Hechizada | 🔴 HTTP 429 |
+| Hells Kitchen | 🔴 HTTP 429 |
+| Hey Arnold! | 🔴 HTTP 429 |
+| Historias de Ultratumba | 🔴 HTTP 429 |
+| Homeful (720p) | 🔴 HTTP 429 |
+| Ice Pilots | 🔴 HTTP 429 |
+| Imagen TV+ (720p) | 🔴 HTTP 429 |
+| ITV Deportes (720p) | 🔴 HTTP 429 |
+| ADN Noticias (720p) | 🔴 HTTP 429 |
+| Adrenalina Pura TV (720p) | 🔴 HTTP 429 |
+| Al Ritmo del Jaripeo (720p) | 🔴 HTTP 429 |
+| Archivos Extraterrestres | 🔴 HTTP 429 |
+| Archivos Forenses | 🔴 HTTP 429 |
+| Bob Esponja Pantalones Cuadrados (720p) | 🔴 HTTP 429 |
+| Boruto: Naruto Next Generations | 🔴 HTTP 429 |
+| Bromas Gags Just for Laughs (720p) | 🔴 HTTP 429 |
+| Captain Tsubasa | 🔴 HTTP 429 |
+| CBS News (720p) | 🔴 HTTP 429 |
+| Claro Sports (720p) | 🔴 HTTP 429 |
+| Conciertos por Stingray (720p) | 🔴 HTTP 429 |
+| COPS | 🔴 HTTP 429 |
+| CSI: Miami | 🔴 HTTP 429 |
+| Cuando los Ángeles Caen (720p) | 🔴 HTTP 429 |
+| Daria | 🔴 HTTP 429 |
+| Death Note | 🔴 HTTP 429 |
+| Desafío Super Humanos | 🔴 HTTP 429 |
+| Dog el cazarrecompensas | 🔴 HTTP 429 |
+| Enchufe.TV | 🔴 HTTP 429 |
+| Estrellas de Acción | 🔴 HTTP 429 |
+| Euronews Español (684p) | 🔴 HTTP 429 |
 
 </details>
