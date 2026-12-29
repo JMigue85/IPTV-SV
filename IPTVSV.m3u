@@ -519,7 +519,7 @@ http://45.186.106.207:8000/play/a06r/index.m3u8
 http://45.186.106.207:8000/play/a06s/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/1JznRxPL/MC.png" group-title="Costa Rica",MultiCinema
-http://181.119.110.231:8080/play/a03x/index.m3u8
+http://200.115.120.1:8000/play/a017/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/1JznRxPL/MC.png" group-title="Costa Rica",MultiCinema[Opc.2]
 http://45.5.117.57:8200/play/a02i/index.m3u8
@@ -997,9 +997,6 @@ http://181.224.255.210:8001/play/a0r4/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://i.imgur.com/j5Vvxd5.png" group-title="Ecuador", Oromar+ TV  (Manabí)
 https://stream.oromar.tv/hls/camriva/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.teleon.tv/logo/vos-y-tv-ec.png" group-title="Ecuador", Vos y TV  
-https://cloud37.ecuatel.com/vostv/live/manifest.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/whIRrjo.png" group-title="Ecuador", Telerama SD  [No 24/7] (Azuay / Nacional)
 https://play.once.net.ec/telerama/live.tv/538.m3u8
 
@@ -1049,8 +1046,6 @@ https://video.compuwebecuador.com:3323/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/mkf2TJ6.png" group-title="Ecuador", Ciracu TV HD (Not 24/7) (Manabí)
 https://cloud37.ecuatel.com/ciracutv/live/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/oukGx28.png" group-title="Ecuador", Curiquingue TV HD [No 24/7] (Pichincha)
-https://live.teve.pro/live/oscar-martinez/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/TIH3zlP.png" group-title="Ecuador", El Sol Network TV HD [No 24/7] (Machala)
 https://streamtv.wnetwork.app/elsolnetworktv.m3u8
@@ -3215,9 +3210,6 @@ https://zylo-cinefriki-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-zylo-cinefr
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/tRxHc5MZ/Diseno-sin-titulo(9).png" group-title="Cine / Películas", Cosmos TV (Formosa / Argentina)[No 24/7]
 https://canaletaplus.com:3922/hybrid/play.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/WvksP6FB/Fabian-Vision.png" group-title="Cine / Películas", Fabian Vision [No 24/7]
-https://183.giatvcdn.com/ssh101/ssh101/fabiantv182/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0c/Marvel_Cinematic_Universe_logo.png" group-title="Cine / Películas", MCU TV [No 24/7]
 https://183.giatvcdn.com/ssh101/ssh101/imcu/playlist.m3u8
 
@@ -3303,8 +3295,8 @@ http://186.148.196.100:8000/play/a01t
 #EXTINF:-1 tvg-id="StudioUniversal.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png",Studio Universal SD [Opc.3]
 http://38.253.117.42:8000/play/a0nn/index.m3u8
 
-#EXTINF:-1 tvg-id="UniversalTV.sv" tvg-logo="https://i.imgur.com/jnjvR5f.png" group-title="Cine / Películas Premium",Universal TV SD 
-http://186.33.1.71:8000/play/a0ih/index.m3u8
+#EXTINF:-1 tvg-id="UniversalTV.sv" tvg-logo="https://i.imgur.com/jnjvR5f.png" group-title="Cine / Películas Premium",Universal TV HD 
+http://200.49.242.13:8000/play/a01a/index.m3u8
 
 #EXTINF:-1 tvg-id="UniversalTV.sv" group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/jnjvR5f.png",Universal TV HD [Opc.2]
 http://181.65.191.173:8069/play/a0gl
@@ -3373,19 +3365,19 @@ http://186.148.196.100:8000/play/a002
 http://167.250.223.26:9998/play/a00m/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO2.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="Cine / Películas Premium",HBO2 HD [Opc.2]
-http://181.119.110.231:8080/play/a019/index.m3u8
+http://45.238.54.249:8000/play/a01f/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO2.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="Cine / Películas Premium",HBO2 HD [Opc.3]
-http://186.33.1.71:8000/play/a00c/index.m3u8
+http://190.61.114.244:8417/play/a04n/index.m3u8
 
 #EXTINF:-1 tvg-id="HBOPlus.ni" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" group-title="Cine / Películas Premium",HBO Plus HD
-http://181.119.110.231:8080/play/a01a/index.m3u8
+http://168.228.44.241:9997/play/a00d/index.m3u8
 
 #EXTINF:-1 tvg-id="HBOPlus.ni" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" group-title="Cine / Películas Premium",HBO Plus HD (Opc.2)
 http://45.5.117.188:8000/play/a011/index.m3u8
 
-#EXTINF:-1 tvg-id="HBOPlus.ni" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" group-title="Cine / Películas Premium",HBO Plus SD (Opc.3)
-http://186.33.1.71:8000/play/a0l4/index.m3u8
+#EXTINF:-1 tvg-id="HBOPlus.ni" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" group-title="Cine / Películas Premium",HBO Plus HD (Opc.3)
+http://38.95.86.104:61400/play/a069/index.m3u8
 
 #EXTINF:-1 tvg-id="HBOPop.ni" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png" group-title="Cine / Películas Premium",HBO POP HD
 http://190.108.83.69:8000/play/a03k/index.m3u8
@@ -3412,7 +3404,7 @@ http://190.108.83.69:8000/play/a03y/index.m3u8
 http://186.33.57.64:9000/play/a00x/index.m3u8
 
 #EXTINF:-1 tvg-id="HBOXtreme.gt" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png",HBO XTREME HD [Opc.3]
-http://186.33.1.71:8000/play/a0l6/index.m3u8
+http://177.53.152.117:8000/play/a012/index.m3u8
 
 #EXTINF:-1 tvg-id="HBOMundi.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png",HBO MUNDI SD (Opc.1)
 http://181.224.255.210:8001/play/a0rf/index.m3u8?hls
@@ -3502,7 +3494,7 @@ http://181.224.255.210:8001/play/a0qv/index.m3u8?hls
 http://45.167.1.136:8000/play/a02r
 
 #EXTINF:-1 tvg-id="Golden.sv" group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/NNd1lYl.png",Golden SD (Opc.3)
-http://186.33.1.71:8000/play/a0jv/index.m3u8
+http://190.0.240.195:8000/play/a09j/index.m3u8
 
 #EXTINF:-1 tvg-id="GoldenEdge.cr" tvg-logo="https://i.imgur.com/SlSbcp3.png" group-title="Cine / Películas Premium",Golden EDGE HD
 http://38.236.104.163:51002/play/a09n/index.m3u8
@@ -3538,7 +3530,7 @@ http://191.97.55.72:8000/play/a0029/index.m3u8
 http://45.228.234.62:8000/play/a06o/index.m3u8
 
 #EXTINF:-1 tvg-id="Multipremier.sv" tvg-logo="https://i.ibb.co/jZsrJSzH/MP.png" group-title="Cine / Películas Premium",Multipremier SD [Opc.3]
-http://186.33.1.71:8000/play/a0ij/index.m3u8
+http://186.33.7.209:8010/play/a0ij/index.m3u8
 
 #EXTINF:-1 tvg-id="Space.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" group-title="Cine / Películas Premium",Space HD 
 http://45.228.234.62:8000/play/a06x/index.m3u8
@@ -3646,10 +3638,10 @@ http://190.60.39.218:8000/play/a01z/index.m3u8
 http://190.60.39.219:8000/play/a01z/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fmh.la/img/logo_flashback.png" group-title="Cine / Películas Premium",FMH FlashBack
-http://86.87.15.10:8006/play/a032/index.m3u8
+http://201.186.41.99:8001/play/a06m/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.fmh.la/img/logo_flashback.png" group-title="Cine / Películas Premium",FMH FlashBack [Opc.2]
-http://201.186.41.99:8001/play/a06m/index.m3u8
+http://86.87.15.10:8006/play/a032/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://go.wintv.pe/cache/logos256/FMH_MOVIES.png" group-title="Cine / Películas Premium",FMH Movies
 http://45.186.254.75:8000/play/a07j/index.m3u8
@@ -4038,6 +4030,9 @@ https://5ab772334c39c.streamlock.net/live-calitv/_definst_/calitv1/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://tvgelive.gq/images/logo-dark.png" group-title="Entretenimiento / Cine / Series", TVGE Internacional (Guinea Ecuatorial)
 https://rpn.bozztv.com/ses/tvge/tvge.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/TJHk6Va.png" group-title="Entretenimiento / Cine / Series", Sol TV (Guinea Ecuatorial)
+https://stream.solmediaeg.com/soltv/soltv.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Entretenimiento / Cine / Series", Crom TV (Rep. Dominicana)
 https://fox.hostlagarto.com:8081/cromtv/playlist.m3u8
@@ -4616,8 +4611,8 @@ http://45.228.234.62:8000/play/a031/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Documentales y Cultura",History Channel HD
 http://181.119.177.253:8000/play/a020/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Documentales y Cultura",History Channel SD [Opc.2]
-http://186.33.47.113:8000/play/a08d/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Documentales y Cultura",History Channel HD [Opc.2]
+http://181.41.153.65:7782/play/a073/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Documentales y Cultura",History Channel SD [Opc.3]
 http://190.117.20.34:8000/play/a0e4/index.m3u8
@@ -5794,6 +5789,9 @@ http://179.0.104.255:8010/play/a04x/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2Z2EmZF.png" group-title="Deportes",DAZN 1 HD [Opc.2]
 http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/OGj3qf5.png" group-title="Deportes",DAZN 2 HD
+http://179.0.104.255:8010/play/a04y/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2rXsq2m.png" group-title="Deportes",DAZN 3 HD
 http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8
