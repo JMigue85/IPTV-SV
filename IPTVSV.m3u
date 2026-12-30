@@ -997,6 +997,9 @@ http://181.224.255.210:8001/play/a0r4/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://i.imgur.com/j5Vvxd5.png" group-title="Ecuador", Oromar+ TV  (Manabí)
 https://stream.oromar.tv/hls/camriva/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://cdn.teleon.tv/logo/vos-y-tv-ec.png" group-title="Ecuador", Vos y TV  
+https://cloud37.ecuatel.com/vostv/live/manifest.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/whIRrjo.png" group-title="Ecuador", Telerama SD  [No 24/7] (Azuay / Nacional)
 https://play.once.net.ec/telerama/live.tv/538.m3u8
 
@@ -1473,6 +1476,9 @@ https://canal11saltatv.unpocodeawita.workers.dev/
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Argentina",Telefe Salta HD [Kick] [No 24/7] (Argentina)
 https://kick.com/eloncetv
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="Argentina",Telefe [YouTube] (Argentina)
+https://www.youtube.com/watch?v=I_QlnFiy6RY
 
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="Argentina",Telefe Internacional SD (Argentina)
 http://190.60.60.114:8000/play/a00r/index.m3u8
@@ -3756,9 +3762,6 @@ http://168.228.44.241:9997/play/a07c/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/DVASpQj.png",Telemundo Miami [Opc.6]
 http://45.192.3.47:8000/play/a0hp/index.m3u8
 
-
-
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Entretenimiento Premium",Telemundo Acción
 https://xumo-drct-ch835-ekq0p.fast.nbcuni.com/live/master.m3u8
 
@@ -4013,6 +4016,9 @@ http://181.79.87.130:8000/play/a0en/index.m3u8
 
 #EXTINF:-1 tvg-id="MTV.sv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsi-NGZhblCE0Ll0cwiUyR6XY5SadlILuEEOtxG3EVdg&s=10" group-title="Entretenimiento Premium",MTV HD [Opc.3]
 http://168.194.103.219:2550/play/a04c/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://carjocosa.space/studio/logo.png" group-title="Entretenimiento Premium",Estudio + TV HD
+https://vd01.streaminghd.net.ar:3113/hybrid/play.m3u8
 
 
 
